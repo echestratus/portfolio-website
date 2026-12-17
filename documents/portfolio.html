@@ -318,6 +318,26 @@
         border-radius: 5pt;
       }
 
+      .field-photos {
+        display: grid;
+        grid-template-columns: 5fr 2fr;
+        gap: 4mm;
+        margin: 10pt 0 4pt;
+      }
+
+      .field-photos figure {
+        margin: 0;
+      }
+
+      .field-photos img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid #dfe3e6;
+        border-radius: 5pt;
+        margin-bottom: 4pt;
+      }
+
       .caption {
         font-size: 7.4pt;
         color: #7b858d;
@@ -450,16 +470,16 @@
         staff can finish a shift without working around the software.
       </p>
       <p>
-        I work across the whole path — data model, API, interface, and the server
-        that publishes it. That last part matters: for one of the hotels I took
-        responsibility for the firewall, remote access, TLS, and container
-        recovery, not only the application code.
+        I build applications from data model to deployment and provide on-site
+        IT support for hotel operations. At Hadith Hotel I work on servers and
+        application recovery. At Mecca Hotel I work on networking, computers,
+        CCTV, and room access.
       </p>
 
       <div class="stat-row">
         <div class="stat"><b>5</b><span>Production systems</span></div>
         <div class="stat"><b>15+</b><span>Corporate websites</span></div>
-        <div class="stat"><b>18</b><span>Documented projects</span></div>
+        <div class="stat"><b>19</b><span>Documented projects</span></div>
         <div class="stat"><b>2</b><span>Countries served</span></div>
       </div>
 
@@ -489,10 +509,10 @@
           </p>
         </div>
         <div class="card">
-          <h3>Infrastructure</h3>
+          <h3>IT support &amp; infrastructure</h3>
           <p>
-            Linux and Windows Server, hardened remote access, firewall rules,
-            reverse proxy, automatic TLS, and containers.
+            Linux and Windows Server, hotel networking, computers, CCTV,
+            room key cards, and container recovery.
           </p>
         </div>
       </div>
@@ -540,13 +560,26 @@
             Indonesia, Saji Nusantara, Humble 8, and Hotel Kampoeng Indonesia.
           </li>
           <li>
-            Owned application and infrastructure delivery for Hadith Hotel:
-            key-only SSH, restricted jump host, Kerio Control firewall and VPN
-            rules, Nginx with Let's Encrypt automatic TLS, and Docker recovery.
-          </li>
-          <li>
             Designed PostgreSQL schemas and REST APIs with server-side role
             checks, audit logging, and immutable ledgers.
+          </li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>IT Support and Infrastructure — PT EGI Resources</h3>
+          <span>Late Sep 2026 – Present</span>
+        </div>
+        <ul>
+          <li>
+            Hadith Hotel — hardened remote access, configured firewall and VPN
+            rules, published the application over HTTPS, and recovered the
+            container stack.
+          </li>
+          <li>
+            Mecca Hotel — set up computers, configured and tested CCTV and
+            room key cards, and traced and tested server-room network connections.
           </li>
         </ul>
       </div>
@@ -782,16 +815,57 @@
       </div>
     </section>
 
-    <!-- 7. Project index -->
+    <!-- Mecca Hotel -->
+    <section class="page">
+      <p class="kicker">07 · Field case study</p>
+      <h2>Mecca Hotel</h2>
+      <p class="muted">IT Support and Infrastructure · PT EGI Resources · December 2026</p>
+      <p>
+        On-site support for hotel computers, CCTV, and room key cards, plus work
+        on the server-room network during an internet service change.
+      </p>
+      <div class="field-photos">
+        <figure>
+          <img src="../public/images/projects/mecca-hotel/network-rack.webp" alt="Mecca Hotel network rack and cabling" />
+          <figcaption class="caption">Server-room rack during the network walkthrough.</figcaption>
+        </figure>
+        <figure>
+          <img src="../public/images/projects/mecca-hotel/key-card-test.webp" alt="Illuminated door-lock reader during a key-card test" />
+          <figcaption class="caption">Room key-card test at the door.</figcaption>
+        </figure>
+      </div>
+      <p>
+        <strong class="accent">Network.</strong> Traced and documented existing uplinks,
+        tested the new wired internet connection, and confirmed internet access
+        from a laptop connected to the hotel’s UniFi Wi-Fi. Investigated phone
+        connectivity and registration issues.
+      </p>
+      <p>
+        <strong class="accent">Hotel operations.</strong> Set up computers, configured
+        Hikvision CCTV and checked recorded playback, and set up and tested room
+        key cards at a door lock.
+      </p>
+      <p class="small">
+        Field notes, project discussions, and two on-site video stills document
+        the work. The Wi-Fi result applies to the path tested.
+      </p>
+      <div class="footer">
+        <span>Farhan Nur Hakim · Portfolio</span>
+        <span>08</span>
+      </div>
+    </section>
+
+    <!-- Project index -->
     <section class="page">
       <p class="kicker">08 · Project index</p>
-      <h2>Eighteen documented projects.</h2>
+      <h2>Nineteen documented projects.</h2>
       <p class="muted">
         Full case studies, including scope and evidence, are on the website.
       </p>
 
       <div style="margin-top: 8pt">
         <div class="index-row"><span>Hadith Hotel Management System</span><span>Next.js · PostgreSQL</span></div>
+        <div class="index-row"><span>Mecca Hotel</span><span>IT support · Networking</span></div>
         <div class="index-row"><span>Job Talentio</span><span>Next.js · NestJS</span></div>
         <div class="index-row"><span>EGI Optik Inventory System</span><span>Next.js · PostgreSQL</span></div>
         <div class="index-row"><span>Cari Kerja</span><span>Next.js · NestJS</span></div>
@@ -832,11 +906,11 @@
 
       <div class="footer">
         <span>Farhan Nur Hakim · Portfolio</span>
-        <span>08</span>
+        <span>09</span>
       </div>
     </section>
 
-    <!-- 9. Contact -->
+    <!-- Contact -->
     <section class="page cover">
       <div class="cover-grid"></div>
       <div class="cover-inner">

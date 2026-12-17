@@ -4,12 +4,12 @@ export const about = {
   paragraphs: [
     "I have spent the last two years at PT EGI Resources and its subsidiaries, building the web platforms that the group's businesses run on: a holding-company site, a defence-optics company site, three hospitality brands, a cafe platform, an internal inventory system, and a hotel management system used daily by front-office and warehouse staff.",
     "I started in telecommunications engineering, where the groundwork was signal processing, machine learning, and measurement. That background still shapes how I work: I care about correctness, traceability, and what happens when a system is under real load rather than on a demo screen.",
-    "My work is not limited to application code. For Hadith Hotel I also took responsibility for the on-premise side — hardening remote access to the Windows and Linux servers, publishing the application behind the hotel's firewall and reverse proxy, and bringing the container stack back to a healthy public HTTPS state.",
+    "I also provide IT support and manage on-site infrastructure for the group's hotels. At Hadith Hotel I worked on servers, remote access, and application recovery. At Mecca Hotel I worked on the server-room network, computers, CCTV, and room key cards.",
   ],
   facts: [
     { label: "Based in", value: "Kota Tasikmalaya, West Java" },
     { label: "Known as", value: "Hakim" },
-    { label: "Current role", value: "Software Engineer, PT EGI Resources" },
+    { label: "Current roles", value: "Full Stack Web Developer · IT Support and Infrastructure" },
     { label: "Focus", value: "Fullstack, backend & infrastructure" },
     { label: "Core stack", value: "Go, TypeScript, Next.js, PostgreSQL" },
     { label: "Availability", value: "Open to fullstack & backend roles" },
@@ -42,10 +42,10 @@ export const capabilities = [
     items: ["YOLO models", "Android", "Edge devices", "TensorFlow"],
   },
   {
-    title: "On-premise infrastructure",
+    title: "IT support & infrastructure",
     description:
-      "Server and network work for a live hotel: hardened remote access, firewall rules, reverse proxy with automatic TLS, and container recovery.",
-    items: ["Linux & Windows Server", "Nginx", "Let's Encrypt", "Kerio VPN"],
+      "On-site support for hotel computers, networks, CCTV, and room access, alongside server administration and application recovery.",
+    items: ["Linux & Windows Server", "MikroTik", "UniFi", "Hikvision"],
   },
 ];
 
@@ -64,10 +64,18 @@ export const employment = [
     highlights: [
       "Delivered 15+ corporate websites across EGI Resources and its subsidiaries.",
       "Shipped production systems: Hadith Hotel HMS, EGI Optik inventory, Job Talentio, Cari Kerja, and the 7Oz Espresso platform.",
-      "Handled on-premise server and network work for Hadith Hotel, including remote access hardening and HTTPS publishing.",
     ],
     technologies: ["Next.js", "React", "NestJS", "Go", "PostgreSQL", "Docker", "Nginx"],
     href: "/projects/",
+    additionalRole: {
+      title: "IT Support and Infrastructure",
+      period: "Late Sep 2026 – Present",
+      highlights: [
+        "Hadith Hotel: hardened remote access, configured firewall and VPN rules, published the application over HTTPS, and recovered the container stack.",
+        "Mecca Hotel: set up computers, configured Hikvision CCTV and room key cards, and traced and tested server-room network connections.",
+      ],
+      caseStudy: { label: "Mecca Hotel case study", href: "/projects/mecca-hotel-infrastructure/" },
+    },
   },
   {
     company: "PT AGAT Netcentric",
@@ -205,6 +213,10 @@ export const skillGroups = [
       "Meilisearch",
       "MinIO / S3",
     ],
+  },
+  {
+    title: "IT support & networking",
+    items: ["MikroTik", "UniFi", "BDCOM", "Hikvision", "Network troubleshooting", "Room key-card setup"],
   },
   {
     title: "Mobile & AI",

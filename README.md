@@ -40,7 +40,7 @@ Rules for agents live in `.cursor/rules/` and `AGENTS.md`.
 
 All project and profile content is centralized:
 
-- `src/data/projects.ts` — 17 project case studies
+- `src/data/projects.ts` — project case studies
 - `src/data/project-types.ts` — typed schema
 - `src/data/profile.ts` — about, capabilities, skills, experience, education
 - `src/data/site.ts` — identity, contact links, navigation

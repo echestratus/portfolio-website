@@ -32,7 +32,7 @@ Cloudflare Pages can run Next.js SSR through the OpenNext adapter, but that requ
 |---|---|---|
 | `/` | Static | `src/app/page.tsx` |
 | `/projects/` | Static | `src/app/projects/page.tsx` |
-| `/projects/[slug]/` | Pre-rendered (17 pages) | `src/app/projects/[slug]/page.tsx` + `generateStaticParams` |
+| `/projects/[slug]/` | Pre-rendered for each project | `src/app/projects/[slug]/page.tsx` + `generateStaticParams` |
 | `/404.html` and `/404/` | Static | `src/app/not-found.tsx` |
 | `/robots.txt` | Static at build time | `src/app/robots.ts` |
 | `/sitemap.xml` | Static at build time | `src/app/sitemap.ts` |

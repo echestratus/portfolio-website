@@ -80,9 +80,17 @@ Where a claim could only be supported by the PDF, the project page says so in it
 ### Hadith Hotel on-premise infrastructure
 
 - **Basis:** the author's written account of the engagement, including the architecture, the rules applied, and the test results.
+- **Role timeline:** the author dates the start of the additional IT Support and Infrastructure role to late September, when the Hadith Hotel project began. The portfolio uses late September 2026 as the start date based on the engagement timeline.
 - **Verified in the account:** key-only SSH on Linux and Windows Server, a restricted jump host limited to the administrative port, Kerio Control forwarding and VPN rules with a non-administrative VPN identity, Remote Desktop over SSH tunnel and over VPN, Nginx reverse proxy with Let's Encrypt automatic renewal, and the restart of the PostgreSQL, MinIO, and application containers with a public health response reporting database and storage ready.
 - **Withheld:** every address, hostname, VPN range, account name, path, and credential.
 - **Not claimed:** that the description is a current audit. The site states it reflects the configuration and test results recorded during the engagement.
+
+### Mecca Hotel
+
+- **Basis:** the author's written brief, December 2026 field notes, project discussions, and original on-site video.
+- **Network:** the field notes and chats record physical uplink tracing, wired internet tests, and successful internet access from a laptop on one UniFi Wi-Fi path. They also document VoIP connectivity and registration diagnostics. Hotel-wide Wi-Fi coverage, network isolation, and restored room-to-room calls remain unverified.
+- **Hotel operations:** the author reports computer setup, Hikvision CCTV configuration, and room key-card setup. Video shows an iVMS-4200 recorded-playback check and a key-card test at a door reader.
+- **Published media:** two video stills show the server-room rack and the door reader during testing. CCTV footage, room identifiers, and detailed network maps were excluded from publication.
 
 ### EGI Optics
 
@@ -132,7 +140,7 @@ Company attribution for each project comes from the author's brief and is stored
 
 | Employer | Projects and sites |
 |---|---|
-| PT EGI Resources | Holding site, Job Talentio, Cari Kerja, Hadith Hotel HMS, 7Oz Espresso, Saji Nusantara, Humble 8, Hotel Kampoeng Indonesia |
+| PT EGI Resources | Holding site, Job Talentio, Cari Kerja, Hadith Hotel HMS, Mecca Hotel IT infrastructure, 7Oz Espresso, Saji Nusantara, Humble 8, Hotel Kampoeng Indonesia |
 | PT EGI Resources — EGI Optik Indonesia (defence subholding) | EGI Optics, EGI Optik Inventory System |
 | PT AGAT Netcentric | Combat management system work (skills and experience only) |
 | Nextgen Innotech Solutions | Procurement work (experience only) |
@@ -140,12 +148,12 @@ Company attribution for each project comes from the author's brief and is stored
 | Freelance | Dev Battalion (VILERT), Drite Attire |
 | Bootcamp and university | HerbCam, TenunSantara, Peworld, Blanja, Mama Recipe |
 
-The CV states the EGI Resources role as November 2024 – February 2026; the author confirmed the role is ongoing, so the site and both documents use "Nov 2024 – Present". The CV does not include dates for the group-wide infrastructure engagement, so that work is dated by year only.
+The author confirmed that the software role at EGI Resources is ongoing, so the site and both documents use "Nov 2024 – Present". The additional IT Support and Infrastructure role is listed separately within the same employer and begins in late September 2026.
 
 ## Documents
 
 - `documents/resume.html` → `public/farhan-nur-hakim-resume.pdf`: single column, no tables, no text boxes, no images, standard sans-serif, selectable text. Verified by extracting the PDF text layer.
-- `documents/portfolio.html` → `public/farhan-nur-hakim-portfolio.pdf`: nine A4 pages, images and text, also with a selectable text layer.
+- `documents/portfolio.html` → `public/farhan-nur-hakim-portfolio.pdf`: ten A4 pages with images and selectable text, including the Mecca Hotel field case study.
 - Both files are rebuilt by `npm run build:documents`; the site, the resume, and the deck share the same project list, employer mapping, and contact details.
 - The digital infrastructure summary is described without addresses, hostnames, or credentials in all three places.
 

@@ -30,7 +30,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Selected work"
             title="Systems built for real operations."
-            description="Four case studies where the interesting part is not the landing page, but the data model, the permissions, and what happens when a shift is busy."
+            description="Software and on-site infrastructure for hotel operations, recruitment, and customer services."
             action={
               <Link
                 href="/projects/"
@@ -229,6 +229,33 @@ export default function HomePage() {
                         </li>
                       ))}
                     </ul>
+                    {item.additionalRole && (
+                      <div className="mt-5 border-t border-line pt-5">
+                        <h4 className="text-[15px] font-semibold">{item.additionalRole.title}</h4>
+                        <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
+                          {item.additionalRole.period}
+                        </p>
+                        <ul className="mt-3 space-y-1.5">
+                          {item.additionalRole.highlights.map((highlight) => (
+                            <li key={highlight} className="flex gap-2.5 text-sm leading-relaxed">
+                              <span
+                                aria-hidden="true"
+                                className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent"
+                              />
+                              <span className="text-fg/85">{highlight}</span>
+                            </li>
+                          ))}
+                        </ul>
+                        <Link
+                          href={item.additionalRole.caseStudy.href}
+                          prefetch={false}
+                          className="mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+                        >
+                          {item.additionalRole.caseStudy.label}
+                          <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                        </Link>
+                      </div>
+                    )}
                   </div>
                 </div>
               </Reveal>

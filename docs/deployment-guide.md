@@ -153,7 +153,7 @@ HTTPS is provisioned automatically and is included in the free plan.
 
 - [ ] `https://<domain>/` returns 200 and the dark/light toggle persists after reload.
 - [ ] `/projects/` search, category chips, and the technology filter work.
-- [ ] All 18 `/projects/<slug>/` pages load and have a single `h1`.
+- [ ] All `/projects/<slug>/` pages load and have a single `h1`.
 - [ ] The resume PDF downloads from the header, hero, and contact section.
 - [ ] The portfolio PDF downloads from the header, hero, and contact section.
 - [ ] Both PDFs open with a selectable text layer (resume must remain ATS-parseable).
