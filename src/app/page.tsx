@@ -14,8 +14,16 @@ import { Reveal } from "@/components/reveal";
 import { DownloadButtons } from "@/components/download-buttons";
 import { SectionHeading, Eyebrow } from "@/components/section-heading";
 import { ProjectCard } from "@/components/project-card";
-import { featuredProjects, projects } from "@/data/projects";
-import { about, capabilities, education, employment, infrastructure, principles, skillGroups } from "@/data/profile";
+import { featuredProjects, infrastructureProjects, projects } from "@/data/projects";
+import {
+  about,
+  capabilities,
+  education,
+  employment,
+  hadithInfrastructure,
+  principles,
+  skillGroups,
+} from "@/data/profile";
 import { siteConfig } from "@/data/site";
 
 const capabilityIcons = [Layers, Database, Braces, Sparkles];
@@ -264,25 +272,59 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-t border-line bg-surface/40">
+      <section id="infrastructure" className="border-t border-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
           <Reveal>
             <SectionHeading
               eyebrow="Infrastructure"
-              title={infrastructure.title}
-              description={infrastructure.summary}
+              title="Hotel IT support and infrastructure"
+              description="On-site IT work at PT EGI Resources, from server administration to hotel networking and equipment setup."
             />
           </Reveal>
 
-          <div className="mt-10 grid gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
-            {infrastructure.points.map((point, index) => (
+          {infrastructureProjects.map((project) => (
+            <Reveal key={project.id} as="article" className="mt-8 rounded-xl border border-line bg-surface p-5 sm:p-6">
+              <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <h3 className="text-xl font-semibold tracking-tight">{project.title}</h3>
+                  <p className="mt-1 text-sm text-muted">{project.tagline}</p>
+                </div>
+                <Link
+                  href={`/projects/${project.slug}/`}
+                  prefetch={false}
+                  className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border border-line-strong px-4 text-sm font-medium text-accent transition-colors hover:border-accent"
+                >
+                  View case study
+                  <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                </Link>
+              </div>
+              <ul className="mt-5 grid gap-x-8 gap-y-3 border-t border-line pt-5 text-sm leading-relaxed text-muted sm:grid-cols-2">
+                {project.features.map((feature) => (
+                  <li key={feature} className="flex gap-2.5">
+                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          ))}
+
+          <Reveal className="mt-10">
+            <h3 className="text-xl font-semibold tracking-tight">{hadithInfrastructure.title}</h3>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+              {hadithInfrastructure.summary}
+            </p>
+          </Reveal>
+
+          <div className="mt-5 grid gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
+            {hadithInfrastructure.points.map((point, index) => (
               <Reveal key={point.title} delay={index * 30} className="bg-bg">
                 <div className="h-full p-6">
                   <div className="flex items-center gap-2.5">
                     <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-line bg-surface text-accent">
                       <Server className="h-4 w-4" aria-hidden="true" />
                     </span>
-                    <h3 className="text-[14px] font-semibold tracking-[-0.01em]">{point.title}</h3>
+                    <h4 className="text-[14px] font-semibold tracking-[-0.01em]">{point.title}</h4>
                   </div>
                   <p className="mt-3 text-sm leading-relaxed text-muted">{point.detail}</p>
                 </div>
@@ -293,7 +335,7 @@ export default function HomePage() {
           <Reveal delay={60}>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <ul className="flex flex-wrap gap-1.5">
-                {infrastructure.technologies.map((technology) => (
+                {hadithInfrastructure.technologies.map((technology) => (
                   <li
                     key={technology}
                     className="rounded-md border border-line bg-surface px-2 py-1 font-mono text-[10px] text-muted"
@@ -304,8 +346,7 @@ export default function HomePage() {
               </ul>
             </div>
             <p className="mt-4 max-w-2xl text-xs leading-relaxed text-muted">
-              {infrastructure.note} Verified against the configurations and test results at the time
-              of the engagement; this is not a live audit of the current server state.
+              {hadithInfrastructure.note}
             </p>
           </Reveal>
         </div>

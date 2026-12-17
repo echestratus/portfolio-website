@@ -127,8 +127,8 @@ export const employment = [
  * On-premise infrastructure engagement at Hadith Hotel Samarkand.
  * Deliberately omits addresses, hostnames, and credentials.
  */
-export const infrastructure = {
-  title: "Hadith Hotel on-premise infrastructure",
+export const hadithInfrastructure = {
+  title: "Hadith Hotel",
   employer: "Hadith Hotel Samarkand — PT EGI Resources",
   period: "2026",
   summary:
@@ -177,7 +177,7 @@ export const infrastructure = {
     "SSH",
     "VPN",
   ],
-  note: "Internal infrastructure. No addresses, hostnames, or credentials are published.",
+  note: "The configurations and test results reflect the work completed during the engagement.",
 };
 
 export const skillGroups = [

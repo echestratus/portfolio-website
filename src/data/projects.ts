@@ -1483,6 +1483,9 @@ export const projects: Project[] = [
 ];
 
 export const featuredProjects = projects.filter((project) => project.featured);
+export const infrastructureProjects = projects.filter((project) =>
+  project.category.includes("IT Infrastructure"),
+);
 
 export function getProjectBySlug(slug: string) {
   return projects.find((project) => project.slug === slug);
