@@ -407,6 +407,12 @@
       .accent {
         color: #0e7490;
       }
+
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 2pt;
+      }
     </style>
   </head>
   <body>
@@ -441,7 +447,7 @@
         <div class="cover-meta">
           <div>
             <strong>Email</strong>
-            farhanz.nh.13@gmail.com
+            <a href="mailto:farhanz.nh.13@gmail.com">farhanz.nh.13@gmail.com</a>
           </div>
           <div>
             <strong>Known as</strong>
@@ -453,7 +459,7 @@
           </div>
           <div>
             <strong>Online</strong>
-            farhan-nur-hakim.pages.dev
+            <a href="https://farhan-nur-hakim.pages.dev/">farhan-nur-hakim.pages.dev</a>
           </div>
         </div>
       </div>
@@ -477,8 +483,7 @@
       </p>
 
       <div class="stat-row">
-        <div class="stat"><b>5</b><span>Production systems</span></div>
-        <div class="stat"><b>15+</b><span>Corporate websites</span></div>
+        <div class="stat"><b>5</b><span>Operational platforms</span></div>
         <div class="stat"><b>19</b><span>Documented projects</span></div>
         <div class="stat"><b>2</b><span>Countries served</span></div>
       </div>
@@ -543,7 +548,7 @@
 
       <div class="job">
         <div class="job-head">
-          <h3>Software Engineer — PT EGI Resources</h3>
+          <h3>Full Stack Web Developer — PT EGI Resources</h3>
           <span>Nov 2024 – Present</span>
         </div>
         <p class="org">
@@ -551,7 +556,7 @@
         </p>
         <ul>
           <li>
-            Delivered five production systems: Hadith Hotel Management System,
+            Contributed to Hadith Hotel Management System,
             EGI Optik Inventory System, Job Talentio, Cari Kerja, and the 7Oz
             Espresso platform.
           </li>
@@ -659,7 +664,7 @@
     <!-- 4. Hadith HMS -->
     <section class="page">
       <p class="kicker">03 · Featured project</p>
-      <h2>Hadith Hotel Management System</h2>
+      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/hadith-hotel-hms/">Hadith Hotel Management System</a></h2>
       <p class="muted">
         Hotel operations platform for a property in Samarkand — and the on-premise
         servers that publish it.
@@ -702,7 +707,7 @@
     <!-- 5. Job Talentio -->
     <section class="page">
       <p class="kicker">04 · Featured project</p>
-      <h2>Job Talentio</h2>
+      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/job-talentio/">Job Talentio</a></h2>
       <p class="muted">
         Job portal and applicant tracking system for the Uzbekistan market,
         operating in Uzbek, Russian, and English.
@@ -726,9 +731,10 @@
         Meilisearch for search, and Redis queues for alerts and indexing.
       </p>
       <p class="small">
-        <strong class="accent">Live.</strong> Currently served from the staging
-        deployment at staging.jobtalent.io, with 252 published vacancies across
-        hospitality, IT, sales, and finance. Repositories are public.
+        <strong class="accent">Public demo.</strong> The
+        <a href="https://staging.jobtalent.io/en">Job Talentio staging site</a>
+        and <a href="https://github.com/EGI-HOLDING/job-talentio">source repository</a>
+        are public. The screenshots show the staging build as captured in November 2026.
       </p>
 
       <div class="footer">
@@ -740,7 +746,7 @@
     <!-- 6. Inventory -->
     <section class="page">
       <p class="kicker">05 · Featured project</p>
-      <h2>EGI Optik Inventory System</h2>
+      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/egi-optik-ims/">EGI Optik Inventory System</a></h2>
       <p class="muted">
         Inventory and asset ledger for a defence-optics company, built mobile-first
         for the warehouse floor.
@@ -757,9 +763,9 @@
       <p class="caption">Barcode label printing (left) and the staff sign-in (right).</p>
 
       <p class="small">
-        <strong>Coverage.</strong> Receiving, issuing, transfers, and stocktakes;
-        serial and lot lifecycles; calibration and document expiry tracking;
-        barcode label printing; product and serial history views.
+        <strong>Coverage.</strong> Receiving, issuing, transfers, stocktakes,
+        serial and lot lifecycles, calibration and document expiry tracking,
+        barcode label printing, and product and serial history views.
       </p>
       <p class="small">
         <strong>Build.</strong> A single Next.js application over PostgreSQL. Stock
@@ -768,9 +774,9 @@
         scanning works on warehouse phones.
       </p>
       <p class="small">
-        <strong class="accent">Note.</strong> The live deployment currently holds a
-        limited data set, so lists appear sparse. The repository is private and a
-        walkthrough can be arranged.
+        <strong class="accent">Evidence.</strong> The production screenshots from
+        November 2026 show a limited data set. The case study documents the
+        internal deployment and the work performed.
       </p>
 
       <div class="footer">
@@ -782,10 +788,10 @@
     <!-- 7. 7Oz -->
     <section class="page">
       <p class="kicker">06 · Featured project</p>
-      <h2>7Oz Espresso</h2>
+      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/7oz-espresso/">7Oz Espresso</a></h2>
       <p class="muted">
-        Cafe platform for a brand with outlets across Uzbekistan: public website,
-        staff dashboard, and a Go API.
+        Public website, staff dashboard, and Go API for a cafe brand with
+        locations in Indonesia and Uzbekistan.
       </p>
       <img class="shot" style="height: 82mm" src="../public/images/projects/7oz-cafe/home.webp" alt="7Oz Espresso homepage" />
       <p class="caption">
@@ -793,20 +799,20 @@
       </p>
 
       <p class="small">
-        <strong>Coverage.</strong> Menu, outlets, gallery, stories, and
-        reservations on the public site; content, customers, loyalty, membership,
-        and staff users in the dashboard.
+        <strong>Coverage.</strong> The public site includes the menu, outlets, gallery,
+        stories, and reservations. The dashboard manages content, customers,
+        loyalty, memberships, and staff.
       </p>
       <p class="small">
         <strong>Build.</strong> A Turborepo monorepo with three deployable apps: a
         public Next.js site, an internal Next.js dashboard, and a Go/Fiber REST API
         over PostgreSQL and Redis. Sessions, RBAC, and audit logging live in the
-        API; releases run through containerized staging and production stacks
-        behind nginx.
+        API. Staging and production run in containers behind Nginx.
       </p>
       <p class="small">
-        <strong class="accent">Live.</strong> Served at 7oz-espresso.com from the
-        group's own infrastructure, with a public repository.
+        <strong class="accent">Public access.</strong> Visit the
+        <a href="https://7oz-espresso.com/">7Oz Espresso website</a> or view the
+        <a href="https://github.com/echestratus/7oz-cafe-website">source repository</a>.
       </p>
 
       <div class="footer">
@@ -818,7 +824,7 @@
     <!-- Mecca Hotel -->
     <section class="page">
       <p class="kicker">07 · Field case study</p>
-      <h2>Mecca Hotel</h2>
+      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/mecca-hotel-infrastructure/">Mecca Hotel</a></h2>
       <p class="muted">IT Support and Infrastructure · PT EGI Resources · December 2026</p>
       <p>
         On-site support for hotel computers, CCTV, and room key cards, plus work
@@ -860,29 +866,29 @@
       <p class="kicker">08 · Project index</p>
       <h2>Nineteen documented projects.</h2>
       <p class="muted">
-        Full case studies, including scope and evidence, are on the website.
+        Each project opens its case study on the <a href="https://farhan-nur-hakim.pages.dev/projects/">portfolio website</a>.
       </p>
 
       <div style="margin-top: 8pt">
-        <div class="index-row"><span>Hadith Hotel Management System</span><span>Next.js · PostgreSQL</span></div>
-        <div class="index-row"><span>Mecca Hotel</span><span>IT support · Networking</span></div>
-        <div class="index-row"><span>Job Talentio</span><span>Next.js · NestJS</span></div>
-        <div class="index-row"><span>EGI Optik Inventory System</span><span>Next.js · PostgreSQL</span></div>
-        <div class="index-row"><span>Cari Kerja</span><span>Next.js · NestJS</span></div>
-        <div class="index-row"><span>7Oz Espresso</span><span>Go · Next.js</span></div>
-        <div class="index-row"><span>EGI Resources Holding</span><span>React · FastAPI</span></div>
-        <div class="index-row"><span>EGI Optik Indonesia</span><span>WordPress · PHP</span></div>
-        <div class="index-row"><span>Saji Nusantara</span><span>Next.js</span></div>
-        <div class="index-row"><span>Humble 8</span><span>Next.js</span></div>
-        <div class="index-row"><span>Hotel Kampoeng Indonesia</span><span>Next.js · Exely</span></div>
-        <div class="index-row"><span>VILERT IoT Monitoring</span><span>React · Express · MQTT</span></div>
-        <div class="index-row"><span>Smart Camera Lobster</span><span>YOLOv7 · StrongSORT</span></div>
-        <div class="index-row"><span>HerbCam</span><span>Android · YOLOv5</span></div>
-        <div class="index-row"><span>TenunSantara</span><span>Kotlin · TensorFlow</span></div>
-        <div class="index-row"><span>Drite Attire</span><span>E-commerce</span></div>
-        <div class="index-row"><span>Peworld</span><span>React · Redux</span></div>
-        <div class="index-row"><span>Blanja</span><span>React · Go Fiber</span></div>
-        <div class="index-row"><span>Mama Recipe</span><span>Next.js</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/hadith-hotel-hms/">Hadith Hotel Management System</a><span>Next.js · PostgreSQL</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/mecca-hotel-infrastructure/">Mecca Hotel</a><span>IT support · Networking</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/job-talentio/">Job Talentio</a><span>Next.js · NestJS</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/egi-optik-ims/">EGI Optik Inventory System</a><span>Next.js · PostgreSQL</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/cari-kerja/">Cari Kerja</a><span>Next.js · NestJS</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/7oz-espresso/">7Oz Espresso</a><span>Go · Next.js</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/egi-resources/">EGI Resources Holding</a><span>React · FastAPI</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/egi-optics/">EGI Optik Indonesia</a><span>WordPress · PHP</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/saji-nusantara/">Saji Nusantara</a><span>Next.js</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/humble8/">Humble 8</a><span>Next.js</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/hotel-kampoeng-indonesia/">Hotel Kampoeng Indonesia</a><span>Next.js · Exely</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/vilert/">VILERT IoT Monitoring</a><span>React · Express · MQTT</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/smart-camera-lobster/">Smart Camera Lobster</a><span>YOLOv7 · StrongSORT</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/herbcam/">HerbCam</a><span>Android · YOLOv5</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/tenunsantara/">TenunSantara</a><span>Kotlin · TensorFlow</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/drite-attire/">Drite Attire</a><span>E-commerce</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/peworld/">Peworld</a><span>React · Redux</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/blanja/">Blanja</a><span>React · Go Fiber</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/mama-recipe/">Mama Recipe</a><span>Next.js</span></div>
       </div>
 
       <div class="rule"></div>
@@ -900,8 +906,7 @@
         database and object storage as ready.
       </p>
       <p class="small muted">
-        Internal infrastructure — no addresses, hostnames, or credentials are
-        published.
+        <a href="https://farhan-nur-hakim.pages.dev/#infrastructure">View the hotel infrastructure work</a>.
       </p>
 
       <div class="footer">
@@ -919,24 +924,23 @@
           <h2>Let's talk about the system you need built.</h2>
           <p class="lede">
             Open to fullstack and backend roles, and to selected freelance work.
-            Repositories, architecture detail, and walkthroughs of the internal
-            systems are available on request.
+            Contact me to discuss a project or request a walkthrough.
           </p>
         </div>
 
         <div>
           <p class="contact-line" style="color: #e9ecef">
-            farhanz.nh.13@gmail.com
+            <a href="mailto:farhanz.nh.13@gmail.com">farhanz.nh.13@gmail.com</a>
           </p>
-          <p class="contact-line" style="color: #a9b3bc">+62 821-1915-1861</p>
+          <p class="contact-line" style="color: #a9b3bc"><a href="tel:+6282119151861">+62 821-1915-1861</a></p>
           <p class="contact-line" style="color: #a9b3bc">
-            linkedin.com/in/farhan-nur-hakim
+            <a href="https://id.linkedin.com/in/farhan-nur-hakim">linkedin.com/in/farhan-nur-hakim</a>
           </p>
           <p class="contact-line" style="color: #a9b3bc">
-            github.com/echestratus
+            <a href="https://github.com/echestratus">github.com/echestratus</a>
           </p>
           <p class="contact-line" style="color: #22d3ee">
-            farhan-nur-hakim.pages.dev
+            <a href="https://farhan-nur-hakim.pages.dev/">farhan-nur-hakim.pages.dev</a>
           </p>
           <p class="small" style="color: #6f7b85; margin-top: 10pt">
             Kota Tasikmalaya, West Java, Indonesia

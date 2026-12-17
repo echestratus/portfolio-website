@@ -44,6 +44,7 @@
         margin: 9pt 0 4pt;
         padding-bottom: 2pt;
         border-bottom: 1px solid #b8b8b8;
+        break-after: avoid;
       }
 
       p {
@@ -68,6 +69,12 @@
       .contact {
         font-size: 8.8pt;
         margin-bottom: 1pt;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 1.5pt;
       }
 
       .role {
@@ -117,27 +124,26 @@
       <h1>Farhan Nur Hakim</h1>
       <p class="headline">Fullstack Web Developer &amp; Backend Engineer</p>
       <p class="contact">
-        Kota Tasikmalaya, West Java, Indonesia | +62 821-1915-1861 |
-        farhanz.nh.13@gmail.com
+        Kota Tasikmalaya, West Java, Indonesia |
+        <a href="tel:+6282119151861">+62 821-1915-1861</a> |
+        <a href="mailto:farhanz.nh.13@gmail.com">farhanz.nh.13@gmail.com</a>
       </p>
       <p class="contact">
-        linkedin.com/in/farhan-nur-hakim | github.com/echestratus |
-        Portfolio: farhan-nur-hakim.pages.dev
+        <a href="https://id.linkedin.com/in/farhan-nur-hakim">linkedin.com/in/farhan-nur-hakim</a> |
+        <a href="https://github.com/echestratus">github.com/echestratus</a> |
+        <a href="https://farhan-nur-hakim.pages.dev/">farhan-nur-hakim.pages.dev</a>
       </p>
     </header>
 
     <section>
       <h2>Professional Summary</h2>
       <p>
-        Telecommunications Engineering graduate from Telkom University (GPA
-        3.73/4.00, cum laude) with three years of professional experience
-        building fullstack web platforms and backend services, and providing
-        on-site IT support for hotels. At PT EGI Resources and its subsidiaries delivered 15+
-        corporate websites and five production systems, including a hotel
-        management platform, an inventory ledger, and a multilingual job portal.
-        Works end to end from database schema to deployment: Go, Node.js, and
-        NestJS APIs; Next.js and React interfaces; PostgreSQL; Docker, Nginx, and
-        Linux administration.
+        Fullstack web developer and backend engineer with a Telecommunications
+        Engineering degree from Telkom University (GPA 3.73/4.00, cum laude).
+        Builds web platforms and backend services and provides on-site IT support
+        for hotels. Work at PT EGI Resources spans hotel management, inventory,
+        and multilingual recruitment platforms, from PostgreSQL schema design
+        and API development to Next.js interfaces and deployment with Docker and Nginx.
       </p>
     </section>
 
@@ -178,7 +184,7 @@
       <h2>Work Experience</h2>
 
       <div class="item avoid-break">
-        <p class="line"><span class="role">Software Engineer</span> — PT EGI Resources, Indonesia | Nov 2024 – Present</p>
+        <p class="line"><span class="role">Full Stack Web Developer</span> — PT EGI Resources, Indonesia | Nov 2024 – Present</p>
         <ul>
           <li>
             Build and maintain the group's web estate: the corporate holding
@@ -186,18 +192,16 @@
             sites, and a cafe platform serving outlets in Uzbekistan.
           </li>
           <li>
-            Delivered five internal and public production systems: Hadith Hotel
-            Management System, EGI Optik Inventory System, Job Talentio, Cari
-            Kerja, and the 7Oz Espresso platform.
+            Contributed to Hadith Hotel Management System, EGI Optik Inventory
+            System, Job Talentio, Cari Kerja, and the 7Oz Espresso platform.
           </li>
           <li>
             Designed PostgreSQL schemas and REST APIs with server-side role
             checks, audit logging, and immutable stock and folio ledgers.
           </li>
           <li>
-            Shipped 15+ corporate websites on WordPress with custom themes and
-            block patterns, covering responsive design, SEO readiness, and
-            security hardening.
+            Contributed to the EGI Optik WordPress theme and content, including
+            layout and contrast fixes.
           </li>
         </ul>
         <p class="stack">
@@ -210,12 +214,12 @@
         <p class="line"><span class="role">IT Support and Infrastructure</span> — PT EGI Resources | Late Sep 2026 – Present</p>
         <ul>
           <li>
-            Hadith Hotel — hardened server access, configured firewall and VPN
+            <a href="https://farhan-nur-hakim.pages.dev/#infrastructure">Hadith Hotel</a> — hardened server access, configured firewall and VPN
             rules, published the application over HTTPS, and recovered its
             Docker Compose stack.
           </li>
           <li>
-            Mecca Hotel — set up computers and room key cards, configured
+            <a href="https://farhan-nur-hakim.pages.dev/projects/mecca-hotel-infrastructure/">Mecca Hotel</a> — set up computers and room key cards, configured
             Hikvision CCTV and checked playback, traced server-room cabling,
             and verified internet access on a tested UniFi Wi-Fi connection.
           </li>
@@ -289,21 +293,21 @@
 
       <div class="item avoid-break">
         <p class="line">
-          <span class="role">Hadith Hotel Management System</span> — hotel
+          <a class="role" href="https://farhan-nur-hakim.pages.dev/projects/hadith-hotel-hms/">Hadith Hotel Management System</a> — hotel
           operations platform
         </p>
         <p class="meta">
           Reservations, front office, housekeeping, POS with cashier shifts,
           purchasing, warehouse, assets, invoicing, and night audit. Stock
-          movements recorded as an immutable ledger; server-side permissions and
-          audit log; printable operational documents.
+          movements are recorded in an immutable ledger. The system includes
+          server-side permissions, audit logs, and printable operational documents.
         </p>
         <p class="stack">Next.js, TypeScript, PostgreSQL, Drizzle ORM, MinIO, Playwright</p>
       </div>
 
       <div class="item avoid-break">
         <p class="line">
-          <span class="role">Job Talentio</span> — job portal and applicant
+          <a class="role" href="https://farhan-nur-hakim.pages.dev/projects/job-talentio/">Job Talentio</a> — job portal and applicant
           tracking for the Uzbekistan market
         </p>
         <p class="meta">
@@ -316,7 +320,7 @@
 
       <div class="item avoid-break">
         <p class="line">
-          <span class="role">EGI Optik Inventory System</span> — inventory and
+          <a class="role" href="https://farhan-nur-hakim.pages.dev/projects/egi-optik-ims/">EGI Optik Inventory System</a> — inventory and
           asset ledger for a defence-optics company
         </p>
         <p class="meta">
@@ -330,7 +334,7 @@
 
       <div class="item avoid-break">
         <p class="line">
-          <span class="role">Cari Kerja</span> — live job portal and applicant tracking system
+          <a class="role" href="https://farhan-nur-hakim.pages.dev/projects/cari-kerja/">Cari Kerja</a> — live job portal and applicant tracking system
         </p>
         <p class="meta">
           Indonesian recruitment platform with job search, CV tools, candidate
@@ -342,13 +346,13 @@
 
       <div class="item avoid-break">
         <p class="line">
-          <span class="role">7Oz Espresso</span> — cafe website, staff dashboard,
+          <a class="role" href="https://farhan-nur-hakim.pages.dev/projects/7oz-espresso/">7Oz Espresso</a> — cafe website, staff dashboard,
           and Go API
         </p>
         <p class="meta">
-          Public site with menu, outlets, gallery, and reservations; admin
-          dashboard for content, customers, loyalty, and staff; Go service with
-          PostgreSQL migrations and Redis sessions behind nginx.
+          Public site with menu, outlets, gallery, and reservations. The admin
+          dashboard manages content, customers, loyalty, and staff. The Go API
+          uses PostgreSQL and Redis behind Nginx.
         </p>
         <p class="stack">Next.js, Go Fiber, PostgreSQL, Redis, Docker, Turborepo</p>
       </div>
@@ -364,8 +368,8 @@
         <ul>
           <li>GPA 3.73 / 4.00 (cum laude).</li>
           <li>
-            Final project: Smart Camera Lobster — real-time lobster monitoring and
-            counting at the Aruna cultivation area, using YOLOv7 and StrongSORT.
+            Final project — <a href="https://farhan-nur-hakim.pages.dev/projects/smart-camera-lobster/">Smart Camera Lobster</a>.
+            Real-time lobster monitoring and counting with YOLOv7 and StrongSORT.
           </li>
           <li>
             Coursework: Python, C, IoT, data analysis, machine learning, and

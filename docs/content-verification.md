@@ -23,7 +23,7 @@ Where a claim could only be supported by the PDF, the project page says so in it
 - **Verified:** monorepo layout (`apps/api`, `apps/web`, `apps/admin`, `packages/shared`); NestJS 11, Prisma 6, PostgreSQL, Redis/BullMQ, Meilisearch; public repository; live site.
 - **Verified features:** CV import and parsing, matching, ATS pipeline, Telegram integration, PWA, employer verification, admin moderation. Commit subjects and route trees support each.
 - **Contribution:** 170 commits, the largest single author count.
-- **Refreshed:** six screenshots captured from the staging build in November 2026 (252 published vacancies), replacing the older PDF visuals.
+- **Refreshed:** six screenshots captured from the staging build in November 2026, replacing the older PDF visuals.
 - **Not claimed:** sole authorship, customer numbers, revenue, production SLAs.
 
 ### Hadith Hotel Management System
@@ -129,7 +129,7 @@ Where a claim could only be supported by the PDF, the project page says so in it
 
 - Email `farhanz.nh.13@gmail.com` — verified from the Git author configuration in the inspected repositories.
 - GitHub `https://github.com/echestratus` — verified public profile; also the author identity in the repositories.
-- LinkedIn `https://www.linkedin.com/in/farhan-nur-hakim/` — from the author's CV; profile resolves (HTTP 200).
+- LinkedIn profile slug `farhan-nur-hakim` comes from the author's CV and matches LinkedIn's indexed profile. The PDFs link to the Indonesian profile URL. LinkedIn restricts automated requests, so the direct anonymous fetch could not confirm access.
 - Phone `+62 821-1915-1861` and location "Kota Tasikmalaya, West Java" — from the author's CV. The phone number appears on the resume and portfolio documents, not in the site body.
 - Nickname "Hakim" — supplied by the author; used in the profile card, the about facts, and the portfolio cover.
 - No other social profiles are linked.
@@ -154,13 +154,19 @@ The author confirmed that the software role at EGI Resources is ongoing, so the 
 
 - `documents/resume.html` → `public/farhan-nur-hakim-resume.pdf`: single column, no tables, no text boxes, no images, standard sans-serif, selectable text. Verified by extracting the PDF text layer.
 - `documents/portfolio.html` → `public/farhan-nur-hakim-portfolio.pdf`: ten A4 pages with images and selectable text, including the Mecca Hotel field case study.
-- Both files are rebuilt by `npm run build:documents`; the site, the resume, and the deck share the same project list, employer mapping, and contact details.
+- Both files are rebuilt by `npm run build:documents`. The resume includes selected projects, and the portfolio index covers all 19 published case studies. Both use the website's employer mapping and contact details.
 - The digital infrastructure summary is described without addresses, hostnames, or credentials in all three places.
+
+### PDF audit on 18 December 2026
+
+- Converted contact details and project references to explicit PDF link annotations. Verified every annotation against its HTML anchor after export. The resume contains 13 links and the portfolio contains 37.
+- Verified that the portfolio's 19 project links open the corresponding case study. Confirmed that the Job Talentio staging demo, 7Oz Espresso public site, and public GitHub destinations resolve. Email and telephone links were checked against the documented contact values.
+- Aligned the EGI Resources software role title with the website, removed the unverified duration and WordPress delivery counts from the resume, and dated the Job Talentio and inventory visuals to their November 2026 captures.
 
 ## Bundle content checks
 
 - No `.env` values, tokens, private keys, client names beyond public brands, internal IP addresses, or staff data appear in the site or its assets.
-- The PDF is a copy of the provided portfolio, not the original file. The original remains untouched at the workspace root. The copy contains no credentials.
+- The public PDFs are generated from their HTML sources. The original portfolio supplied by the author remains at the workspace root.
 - The internal HMS and inventory systems are described without their deployment URLs.
 - Public repository links resolve (HTTP 200 at audit time). Private repositories are not linked.
 

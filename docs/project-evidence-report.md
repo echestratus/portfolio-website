@@ -14,7 +14,7 @@ The website never prints these numbers. It states the evidence in plain language
 
 | Project | Level | Public deployment | Public repo | Visual evidence | Notes |
 |---|---|---|---|---|---|
-| Job Talentio | 1 | https://staging.jobtalent.io (staging is the active domain) | Yes | 6 captures from the staging build | 252 published vacancies at capture time |
+| Job Talentio | 1 | https://staging.jobtalent.io/en (public staging demo) | Yes | 6 captures from the staging build | Job listings shown as captured |
 | 7Oz Espresso | 1 | https://7oz-espresso.com | Yes | Live homepage capture | Staff dashboard is private |
 | Cari Kerja | 1 | https://cari-kerja.co.id/id | No | 4 public production captures | HTTP 200 verified 25 November 2026. Technical details and individual contributions checked against the private monorepo. |
 | Hadith Hotel HMS | 1 | Internal production + staging | No | 6 captures from staging, PII and amounts masked | Repository private; walkthrough on request |
@@ -98,3 +98,9 @@ Screenshots of client systems were reviewed before publication. Mecca Hotel's pu
 2. Internal systems cannot show their operational screens without exposing client data.
 3. The portfolio PDF is the only source for several academic and client projects; it is presented as such.
 4. Live URLs can change after the audit date. The deployment guide explains how to re-verify them.
+
+## PDF review on 18 December 2026
+
+- The portfolio PDF links to the public [Job Talentio staging demo](https://staging.jobtalent.io/en). Its screenshots record the November 2026 staging build. Vacancy counts are specific to that capture.
+- The EGI Optik Inventory System screenshots show the production data set available during the November 2026 audit.
+- The PDFs describe the five EGI Resources systems as operational platforms and list the author's role as Full Stack Web Developer, alongside IT Support and Infrastructure. The portfolio index links to the website case study for each documented project.
