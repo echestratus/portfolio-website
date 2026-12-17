@@ -243,6 +243,60 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "mecca-hotel-infrastructure",
+    slug: "mecca-hotel-infrastructure",
+    title: "Mecca Hotel",
+    tagline: "On-site IT support and network infrastructure",
+    shortDescription:
+      "Traced server-room cabling, verified internet access on a hotel Wi-Fi network, set up computers, and tested CCTV playback and room key cards.",
+    overview:
+      "The Mecca Hotel engagement covered the systems staff use on site, from computers and room access to CCTV and the server-room network. During the internet service change, I traced existing uplinks and verified that a laptop on the hotel’s UniFi Wi-Fi could reach the internet through the new connection.",
+    category: ["IT Infrastructure", "Enterprise"],
+    technologies: ["MikroTik", "UniFi", "BDCOM", "Hikvision iVMS-4200", "Yeastar", "Yealink"],
+    features: [
+      "Server-room cable tracing, uplink mapping, and network configuration",
+      "Wired internet and UniFi Wi-Fi connectivity checks",
+      "Computer setup for hotel operations",
+      "Hikvision CCTV configuration and recorded-playback testing",
+      "Room key-card setup and door-lock testing",
+      "VoIP connectivity and phone registration diagnostics",
+    ],
+    contributions: [
+      "Traced and documented existing router-to-switch connections in the server room.",
+      "Tested the new internet connection over Ethernet and confirmed internet access from a laptop connected to the hotel’s UniFi Wi-Fi.",
+      "Set up computers, configured Hikvision CCTV, and checked recorded playback.",
+      "Set up room key cards and tested them at a door lock.",
+      "Investigated connectivity and registration issues affecting the hotel phone system.",
+    ],
+    year: "Dec 2026",
+    role: "IT Support and Infrastructure",
+    organization: "PT EGI Resources — Mecca Hotel",
+    evidence: {
+      level: 2,
+      source: "field-documentation",
+      screenshots: [
+        {
+          src: "/images/projects/mecca-hotel/network-rack.webp",
+          alt: "Network rack and cabling in the Mecca Hotel server room",
+          caption: "Server-room rack during the network walkthrough",
+        },
+        {
+          src: "/images/projects/mecca-hotel/key-card-test.webp",
+          alt: "Illuminated hotel door-lock reader during a room key-card test",
+          caption: "Room key-card test at the door",
+        },
+      ],
+      note: "Field notes, project discussions, and on-site video document the work. The internet check covered a single Wi-Fi test path.",
+    },
+    links: {},
+    confidentiality: "restricted",
+    featured: true,
+    cover: {
+      src: "/images/projects/mecca-hotel/network-rack.webp",
+      alt: "Network rack and cabling in the Mecca Hotel server room",
+    },
+  },
+  {
     id: "7oz-espresso",
     slug: "7oz-espresso",
     title: "7Oz Espresso",

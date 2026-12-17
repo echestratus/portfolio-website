@@ -4,7 +4,7 @@ This report records what each published project can prove, and what the website 
 
 Evidence levels (internal only):
 1. Public live deployment and/or public repository.
-2. Local source code plus genuine UI captures or deployment configuration.
+2. Local source code plus genuine UI captures or deployment configuration. For on-site infrastructure, contemporaneous field notes and original video can supply equivalent evidence.
 3. Portfolio PDF or specification documents only.
 4. Unverified claim — not published.
 
@@ -18,6 +18,7 @@ The website never prints these numbers. It states the evidence in plain language
 | 7Oz Espresso | 1 | https://7oz-espresso.com | Yes | Live homepage capture | Staff dashboard is private |
 | Cari Kerja | 1 | https://cari-kerja.co.id/id | No | 4 public production captures | HTTP 200 verified 25 November 2026. Technical details and individual contributions checked against the private monorepo. |
 | Hadith Hotel HMS | 1 | Internal production + staging | No | 6 captures from staging, PII and amounts masked | Repository private; walkthrough on request |
+| Mecca Hotel | 2 | On-site engagement | — | 2 on-site video stills | Field notes and chats support network diagnostics. The author's brief records computer, CCTV, and key-card setup. |
 | EGI Optik IMS | 2 | Internal production | No | 3 captures from production | Limited live data set; repository private |
 | EGI Resources Holding | 1 | https://egiresources.com | No | Live homepage capture | Private repository |
 | Saji Nusantara | 2 | https://saji-nusantara.com | No | Live homepage capture | Pre-launch checklist still open |
@@ -44,7 +45,7 @@ The website never prints these numbers. It states the evidence in plain language
 - The author has explicitly confirmed that he worked on it for EGI Resources' Kampoeng Indonesia property business.
 - The project page therefore states the live domain, the verified site features, and the fact that attribution rests on the author's confirmation rather than Git history. The sync report records the same limitation.
 
-## On-premise infrastructure engagement
+## Hadith Hotel on-premise infrastructure
 
 The Hadith Hotel infrastructure work is published as a section of the site and as an employment highlight, not as a project case study, because it has no screenshots that can be shown without exposing internal addressing.
 
@@ -62,12 +63,13 @@ The Hadith Hotel infrastructure work is published as a section of the site and a
 - **Portfolio PDF images** (`drite-attire`, `peworld`, `blanja`, `mama-recipe`, `herbcam`, `tenunsantara`, `lobster-monitoring`, `vilert`) were extracted from `Farhan_Nur_Hakim_Portfolio_Summary.pdf`, image by image, then converted to WebP. Their captions state that they come from the portfolio or specification document.
 - **Wireframes were rejected:** `dev-battalion/Spesifikasi Dashboard (1).docx` contains 16 embedded images, but they are placeholder wireframes (grey boxes, empty states) rather than runtime captures, so none were used.
 - **Cari Kerja** (`cari-kerja/`) — four public production captures from 25 November 2026: candidate homepage at desktop and mobile widths, job search and filters, and the employer landing page.
+- **Mecca Hotel** (`mecca-hotel/`) uses a server-room walkthrough still at 01:48 and a room key-card test still at 00:16.8. Both were extracted from December 2026 on-site recordings. The CCTV recording was reviewed as evidence for playback testing.
 - No image was generated, mocked up, or edited to hide missing functionality. No stock photography is presented as a product screenshot.
 - All images were resized to a maximum of 1800 px wide and converted to WebP (quality 82).
 
 ## Data protection during capture
 
-Screenshots of client systems were taken on staging or with a purpose-built read-only review account, and reviewed before publication.
+Screenshots of client systems were reviewed before publication. Mecca Hotel's public stills were selected to avoid identifiable surveillance footage, room identifiers, and detailed network mappings.
 
 | Risk | Handling |
 |---|---|

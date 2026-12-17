@@ -43,6 +43,7 @@ export interface Project {
   organization?: string;
   evidence: {
     level: EvidenceLevel;
+    source?: "field-documentation";
     screenshots: ProjectImage[];
     note?: string;
   };

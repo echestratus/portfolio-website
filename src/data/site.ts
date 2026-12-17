@@ -13,7 +13,7 @@ export const siteConfig = {
   role: "Fullstack Web Developer & Backend Engineer",
   shortRole: "Fullstack & Backend Engineer",
   description:
-    "Fullstack web developer and backend engineer building practical software across web, enterprise, and computer-vision projects. Go, Next.js, React, PostgreSQL, and API-driven systems.",
+    "Farhan Nur Hakim builds fullstack web and backend systems and provides IT support and on-site infrastructure for hotel operations.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://farhan-nur-hakim.pages.dev",
   email: "farhanz.nh.13@gmail.com",
   phone: "+62 821-1915-1861",

@@ -63,7 +63,9 @@ function statusTone(status: Project["status"]) {
 }
 
 function confidentialityLabel(project: Project) {
-  if (project.confidentiality === "restricted") return "Internal system";
+  if (project.confidentiality === "restricted") {
+    return project.evidence.source === "field-documentation" ? "On-site work" : "Internal system";
+  }
   if (project.confidentiality === "review_required") return "Private client / team work";
   return null;
 }
@@ -103,8 +105,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const confidentiality = confidentialityLabel(project);
   const cover = project.cover ?? project.evidence.screenshots[0];
   const gallery = project.evidence.screenshots.filter((image) => image.src !== cover?.src);
+  const fieldDocumentation = project.evidence.source === "field-documentation";
   const requestAccess =
-    !project.links.liveDemo && !project.links.github && project.confidentiality !== "public";
+    !fieldDocumentation &&
+    !project.links.liveDemo &&
+    !project.links.github &&
+    project.confidentiality !== "public";
 
   return (
     <article>
@@ -241,7 +247,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               <p className="mt-2 text-xs leading-relaxed text-muted">{project.evidence.note}</p>
             </div>
 
-            {!hasLinks && !requestAccess && (
+            {!hasLinks && !requestAccess && !fieldDocumentation && (
               <p className="mt-4 text-xs leading-relaxed text-muted">
                 No public repository or demo is available for this project.
               </p>
@@ -475,9 +481,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                   <dd className="max-w-[60%] text-right text-xs font-medium">
                     {project.links.github
                       ? "Public repository"
-                      : project.confidentiality === "restricted"
-                        ? "Private repository"
-                        : "Case study only"}
+                      : fieldDocumentation
+                        ? "Field notes and video stills"
+                        : project.confidentiality === "restricted"
+                          ? "Private repository"
+                          : "Case study only"}
                   </dd>
                 </div>
                 <div className="flex items-start justify-between gap-4 py-3 last:pb-0">
@@ -485,9 +493,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                   <dd className="max-w-[60%] text-right text-xs font-medium">
                     {project.links.liveDemo
                       ? "Public deployment"
-                      : project.confidentiality === "restricted"
-                        ? "Internal / restricted"
-                        : "Case study"}
+                      : fieldDocumentation
+                        ? "On-site engagement"
+                        : project.confidentiality === "restricted"
+                          ? "Internal / restricted"
+                          : "Case study"}
                   </dd>
                 </div>
               </dl>
