@@ -1,22 +1,19 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Download, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Download, MapPin } from "lucide-react";
 import { siteConfig } from "@/data/site";
 
-const focus = [
-  { label: "Backend", value: "Go · NestJS · Express" },
-  { label: "Frontend", value: "Next.js · React · TypeScript" },
-  { label: "Data", value: "PostgreSQL · Prisma · Drizzle" },
-];
-
 export function Hero() {
+  const { portrait } = siteConfig;
+
   return (
     <section className="relative overflow-hidden">
       <div aria-hidden="true" className="grid-backdrop absolute inset-0 -z-10" />
       <div aria-hidden="true" className="accent-glow absolute inset-x-0 top-0 -z-10 h-[520px]" />
 
-      <div className="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:px-8 sm:pb-24 sm:pt-24">
-        <div className="grid items-start gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
-          <div>
+      <div className="mx-auto max-w-6xl px-5 pb-16 pt-8 sm:px-8 sm:pb-24 sm:pt-16 lg:pt-24">
+        <div className="grid gap-y-7 lg:grid-cols-[minmax(0,1fr)_24rem] lg:gap-x-16 lg:gap-y-0">
+          <div className="lg:col-start-1 lg:row-start-1 lg:self-end">
             <div className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/60 px-3 py-1.5 backdrop-blur">
               <span className="relative flex h-1.5 w-1.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
@@ -27,7 +24,7 @@ export function Hero() {
               </span>
             </div>
 
-            <h1 className="mt-7 text-[2.6rem] font-semibold leading-[1.02] tracking-[-0.035em] text-balance sm:text-6xl lg:text-[4.25rem]">
+            <h1 className="mt-5 text-4xl font-semibold leading-[1.02] tracking-[-0.035em] sm:mt-7 sm:text-6xl sm:text-balance lg:text-[4.25rem]">
               {siteConfig.name}
               <span className="mt-3 block text-muted">
                 builds software that{" "}
@@ -38,17 +35,17 @@ export function Hero() {
               </span>
             </h1>
 
-            <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base">
+            <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted sm:mt-6 sm:text-base">
               I build fullstack web and backend systems for hotels, inventory,
               and recruitment. I also provide on-site IT support for hotel
               networks, computers, CCTV, and room access.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-2 sm:mt-8 sm:gap-3">
               <Link
                 href="/projects/"
                 prefetch={false}
-                className="group inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover"
+                className="group inline-flex h-11 items-center gap-2 rounded-full bg-accent px-3.5 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover sm:px-5"
               >
                 Explore projects
                 <ArrowRight
@@ -59,7 +56,7 @@ export function Hero() {
               <a
                 href={siteConfig.resumeFile}
                 download={siteConfig.resumeFileName}
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-line-strong bg-surface px-5 text-sm font-medium transition-colors hover:border-accent/50"
+                className="inline-flex h-11 items-center gap-2 rounded-full border border-line-strong bg-surface px-3.5 text-sm font-medium transition-colors hover:border-accent/50 sm:px-5"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />
                 Download resume
@@ -72,95 +69,48 @@ export function Hero() {
                 Portfolio PDF
               </a>
             </div>
-
-            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted">
-              <span className="inline-flex items-center gap-1.5">
-                <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-                {siteConfig.location}
-              </span>
-              <span className="h-3 w-px bg-line-strong" aria-hidden="true" />
-              <span className="font-mono">Available for freelance &amp; contract work</span>
-            </div>
           </div>
 
-          <div className="relative">
-            <div
-              aria-hidden="true"
-              className="absolute -inset-4 -z-10 rounded-3xl border border-line/60 bg-surface/30"
-            />
-            <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-[var(--shadow)]">
-              <div className="flex items-center justify-between border-b border-line px-4 py-3">
-                <div className="flex items-center gap-1.5" aria-hidden="true">
-                  <span className="h-2 w-2 rounded-full bg-line-strong" />
-                  <span className="h-2 w-2 rounded-full bg-line-strong" />
-                  <span className="h-2 w-2 rounded-full bg-line-strong" />
-                </div>
-                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                  profile.json
-                </span>
-              </div>
-
-              <div className="space-y-4 p-5 font-mono text-[12px] leading-relaxed sm:p-6">
-                <p className="text-muted">
-                  <span className="text-accent">$</span> whoami
-                </p>
-                <div className="space-y-1.5">
-                  <p>
-                    <span className="text-muted">name</span>{" "}
-                    <span className="text-fg">“Farhan Nur Hakim”</span>
-                  </p>
-                  <p>
-                    <span className="text-muted">alias</span>{" "}
-                    <span className="text-fg">“{siteConfig.nickname}”</span>
-                  </p>
-                  <p>
-                    <span className="text-muted">role</span>{" "}
-                    <span className="text-fg">“Fullstack / Backend”</span>
-                  </p>
-                  <p>
-                    <span className="text-muted">focus</span>{" "}
-                    <span className="text-fg">[“web”, “APIs”, “data”]</span>
-                  </p>
-                </div>
-
-                <div className="hairline" />
-
-                <div className="space-y-3">
-                  {focus.map((item) => (
-                    <div key={item.label} className="flex flex-col gap-0.5">
-                      <span className="text-[10px] uppercase tracking-[0.14em] text-muted">
-                        {item.label}
-                      </span>
-                      <span className="text-fg">{item.value}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="hairline" />
-
-                <div className="flex items-center justify-between">
-                  <span className="text-muted">public repos</span>
-                  <a
-                    href={siteConfig.github}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="inline-flex min-h-11 items-center gap-1 text-accent hover:underline"
-                  >
-                    public repos →
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-4 flex items-center justify-between rounded-xl border border-line bg-surface/60 px-4 py-3 backdrop-blur">
-              <p className="text-xs text-muted">
-                Currently building{" "}
-                <span className="text-fg">enterprise web systems</span>
-              </p>
-              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent">
-                Active now
+          <figure className="w-full max-w-sm justify-self-center rounded-2xl border border-line bg-surface p-2.5 shadow-[var(--shadow)] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">
+            <picture className="block aspect-square overflow-hidden rounded-xl bg-surface-2">
+              <source
+                type="image/webp"
+                srcSet={`${portrait.smallSrc} 400w, ${portrait.src} ${portrait.width}w`}
+                sizes="(min-width: 424px) 362px, calc(100vw - 62px)"
+              />
+              <Image
+                src={portrait.src}
+                alt={`Portrait of ${siteConfig.name}`}
+                width={portrait.width}
+                height={portrait.height}
+                loading="eager"
+                fetchPriority="high"
+                className="h-full w-full object-cover object-[center_55%]"
+              />
+            </picture>
+            <figcaption className="mt-1 flex items-center justify-between gap-3 px-2">
+              <span className="text-sm font-medium leading-snug text-fg">
+                {siteConfig.shortRole}
               </span>
-            </div>
+              <a
+                href={siteConfig.github}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="inline-flex min-h-11 shrink-0 items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+              >
+                GitHub
+                <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
+              </a>
+            </figcaption>
+          </figure>
+
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted lg:col-start-1 lg:row-start-2 lg:mt-9 lg:self-start">
+            <span className="inline-flex items-center gap-1.5">
+              <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+              {siteConfig.location}
+            </span>
+            <span className="hidden h-3 w-px bg-line-strong sm:inline-block" aria-hidden="true" />
+            <span className="font-mono">Available for freelance &amp; contract work</span>
           </div>
         </div>
       </div>

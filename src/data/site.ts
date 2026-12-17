@@ -22,6 +22,12 @@ export const siteConfig = {
   location: "Kota Tasikmalaya, West Java, Indonesia",
   shortLocation: "Indonesia",
   employer: "PT EGI Resources",
+  portrait: {
+    src: "/images/profile/farhan-nur-hakim-800.webp",
+    smallSrc: "/images/profile/farhan-nur-hakim-400.webp",
+    width: 800,
+    height: 1067,
+  },
   resumeFile: "/farhan-nur-hakim-resume.pdf",
   resumeFileName: "Farhan-Nur-Hakim-Resume.pdf",
   portfolioFile: "/farhan-nur-hakim-portfolio.pdf",
