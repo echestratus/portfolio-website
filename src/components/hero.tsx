@@ -39,10 +39,9 @@ export function Hero() {
             </h1>
 
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base">
-              Fullstack web developer and backend engineer working across product
-              interfaces, APIs, and data-heavy systems. I turn operational
-              requirements into maintainable software — from hotel and inventory
-              platforms to multilingual hiring pipelines.
+              I build fullstack web and backend systems for hotels, inventory,
+              and recruitment. I also provide on-site IT support for hotel
+              networks, computers, CCTV, and room access.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">

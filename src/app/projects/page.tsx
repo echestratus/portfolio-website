@@ -7,7 +7,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "A catalog of fullstack, backend, enterprise, mobile, and computer-vision projects by Farhan Nur Hakim, with verified scope, technologies, and evidence.",
+    "Case studies by Farhan Nur Hakim across fullstack engineering, backend systems, on-site IT infrastructure, mobile, and computer vision.",
   alternates: { canonical: "/projects/" },
 };
 
@@ -36,12 +36,10 @@ export default function ProjectsPage() {
       <Reveal>
         <Eyebrow>Project catalog</Eyebrow>
         <h1 className="mt-4 max-w-3xl text-3xl font-semibold tracking-[-0.03em] text-balance sm:text-5xl">
-          Seventeen projects, documented with the evidence that exists.
+          Project case studies
         </h1>
         <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
-          Some projects have public repositories and live deployments. Others are internal
-          systems, client work, or academic projects documented through the portfolio PDF. Each
-          case study states its scope and evidence rather than filling the gaps.
+          Software and infrastructure work for businesses, hotels, and research projects.
         </p>
       </Reveal>
 
@@ -70,10 +68,8 @@ export default function ProjectsPage() {
             A note on evidence
           </p>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
-            Public buttons only appear when a URL resolves. Internal hotel and inventory systems
-            are described from their source code and quality materials, not from a public demo.
-            Academic and client projects without a repository are presented as visual case studies
-            and are labelled accordingly.
+            Each case study documents its scope using sources such as public deployments,
+            code, field notes, or original project visuals.
           </p>
         </div>
       </Reveal>
