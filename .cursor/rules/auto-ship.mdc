@@ -1,23 +1,15 @@
 ---
-description: Setelah tugas selesai, commit dan buka PR ke develop. Merge dikerjakan manusia.
+description: Verifikasi, commit langsung ke main, dan push untuk memicu deploy production.
 alwaysApply: true
 ---
 
-# Rilis otomatis (berdiri, jangan tanya)
+# Rilis dari main
 
-Izin tetap dari pemilik. **Jangan** menanyakan "mau commit / buka PR?". **Jangan** menggabungkan PR. Merge, termasuk `develop` ke `main`, dikerjakan manusia supaya bisa dicek dulu.
+Pemilik memberi izin untuk commit dan push langsung ke `main`.
 
-Setelah `npm run lint`, `npm run typecheck`, `npm run build` hijau:
+1. Mulai di `main` yang sudah sinkron dengan `origin/main`.
+2. Setelah `npm run verify` lulus, commit perubahan dengan Conventional Commits tanpa trailer AI.
+3. Jalankan `git fetch origin main` sebelum push. Jika remote sudah maju, integrasikan perubahan terbaru, selesaikan konflik, dan jalankan kembali `npm run verify`.
+4. Jalankan `git push origin main` untuk memicu deploy production. Jika push ditolak karena remote maju, sinkronkan kembali dan ulangi verifikasi.
 
-1. **Commit** di branch `feat/` atau `fix/` yang dibuat dari `develop`, Conventional Commits, tanpa `.env`/token/aset besar tak terpakai, tanpa trailer `Co-authored-by` agen.
-2. **Sebelum push:** `git fetch origin develop` lalu `git merge origin/develop`. Selesaikan konflik sampai tidak ada berkas unmerged. Baru `git push -u origin HEAD:<nama-branch>`.
-3. **PR ke `develop`** (`gh pr create --base develop`). Beri URL-nya, lalu berhenti.
-4. **Jangan** menunggu build Cloudflare, jangan polling `*.pages.dev`, jangan merge.
-
-Setelah manusia menggabungkan PR ke `develop`, branch `develop` menjadi preview deployment hasil review. Setelah manusia menggabungkan `develop` ke `main` (jangan hapus `develop`), push ke `main` memicu build production di Cloudflare Pages. Jangan merge `develop` → `main` sendiri.
-
-Jangan deploy production dari branch fitur. Jangan ship jika tidak ada perubahan, diff berisi secret/URL internal, atau ada klaim konten yang tidak terbukti. Jangan menghapus PDF publik atau `_headers` tanpa alasan.
-
-## Bootstrap (sekali saja)
-
-Saat repository masih kosong dan `develop` belum ada, commit awal dan push `develop` + `main` dari commit yang sama adalah pengecualian yang sah; setelah itu semua perubahan lewat PR.
+Gunakan push biasa agar riwayat `main` tetap utuh. Rilis hanya jika ada perubahan yang lolos verifikasi, bebas secret dan URL internal, serta didukung bukti untuk klaim konten yang ditambahkan.

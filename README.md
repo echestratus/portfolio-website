@@ -19,12 +19,9 @@ Cloudflare Pages builds.
 
 ## Repository workflow
 
-- `main` — production. Push here and Cloudflare Pages builds the live site.
-- `develop` — integration. Every other branch deploys as a preview.
-- Work happens on `feat/*` or `fix/*` branches created from `develop`.
-- Commits follow Conventional Commits and carry no AI co-author trailer.
-- Pull requests target `develop`; a human merges. `develop` → `main` is also a
-  human decision.
+- Start from the latest `main` and run `npm run verify` before shipping changes.
+- Commit directly to `main` with Conventional Commits and human authorship.
+- Push to `origin/main` to trigger the production build on Cloudflare Pages.
 
 Rules for agents live in `.cursor/rules/` and `AGENTS.md`.
 
@@ -54,7 +51,7 @@ Live: **https://farhan-nur-hakim.pages.dev**
 1. Push this repository to GitHub.
 2. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
 3. Build command `npm run build`; output directory `out`.
-4. Production branch `main`. Every other branch becomes a preview deployment.
+4. Set `main` as the production branch.
 5. Environment variables:
    - `NODE_VERSION=22`
    - `NEXT_PUBLIC_SITE_URL=https://farhan-nur-hakim.pages.dev`

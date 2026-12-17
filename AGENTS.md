@@ -31,8 +31,8 @@ npx serve out       # preview hasil build statis
 4. **Proyek asli read-only.** Folder `../*` di luar repo ini tidak boleh diubah.
 5. **Mobile-first.** Uji 390px dan 1280px; tanpa geser samping; target ketuk 44px di ponsel.
 6. **Tanpa secret.** Tidak ada token, URL internal, atau data klien di repo maupun situs.
-7. **Git.** Branch `feat/`/`fix/` dari `develop`, Conventional Commits, tanpa trailer AI, PR ke `develop`, merge oleh manusia.
+7. **Git.** Mulai dari `main` terbaru. Jalankan `npm run verify`, lalu commit langsung ke `main` dengan Conventional Commits tanpa trailer AI. Push ke `origin/main` memicu deploy production.
 
 ## Deploy
 
-Push `main` → production. Push branch lain → preview. Build command `npm run build`, output `out`. Detail: `docs/deployment-guide.md`.
+Cloudflare Pages membangun production dari `main`. Build command `npm run build`, output `out`. Lihat `docs/deployment-guide.md`.

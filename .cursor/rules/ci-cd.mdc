@@ -16,10 +16,10 @@ Actions GitHub berbayar/terbatas. **Jangan menambah workflow di `.github/workflo
 
 ## Deploy
 
-- Push ke `main` → build production. Push ke branch lain → preview deployment (`*.pages.dev`).
+- Push ke `main` memicu build production. Gunakan hasil static export untuk preview lokal.
 - Build command `npm run build`, output `out`. Jangan ubah ke SSR/OpenNext: itu menambah Worker, kuota request, dan biaya.
 - Jangan `wrangler pages deploy` ke project production tanpa persetujuan pemilik. Untuk uji lokal pakai `wrangler pages dev out`.
-- Jangan poll status build Cloudflare, jangan `gh run watch` (tidak ada run). Satu cek setelah merge cukup.
+- Cek hasil deploy di Cloudflare Pages atau situs production saat perlu memastikan perubahan sudah tayang.
 
 ## Batas free plan
 

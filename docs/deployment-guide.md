@@ -63,11 +63,11 @@ python -m http.server 4321 --directory out
    | Root directory | `/` (leave empty) |
    | Production branch | `main` |
 
-   Branch model: `main` is production; `develop` and any `feat/*` or `fix/*`
-   branch produce a preview deployment under `*.pages.dev`. Production deploys
-   only from `main`.
+   Run `npm run verify`, commit directly to `main`, and push to `origin/main`
+   to trigger production. Use the local `out/` export to review changes before
+   pushing.
 
-5. Add environment variables under **Settings → Environment variables** (Production **and** Preview):
+5. Add environment variables under **Settings → Environment variables** (Production):
 
    | Variable | Value |
    |---|---|
@@ -89,7 +89,7 @@ python -m http.server 4321 --directory out
 | Production branch | `main` |
 | Node | 22 |
 
-The project was created through the API with a GitHub source, so every push to `main` starts a production build and every other branch starts a preview build.
+The GitHub integration starts a production build when a commit is pushed to `main`.
 
 ### Do not connect this repo as a Worker
 
@@ -147,7 +147,6 @@ HTTPS is provisioned automatically and is included in the free plan.
   - a 7-day cache for project images
   - inline PDF delivery with a filename
 - `404.html` is used automatically for unknown paths.
-- Push-to-preview deployments are created for non-production branches (these count toward the monthly build allowance).
 
 ## Post-deploy checklist
 

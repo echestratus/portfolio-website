@@ -10,6 +10,6 @@ alwaysApply: true
 - Tidak ada database, API, auth, atau analytics. Data dinamis hanya lewat JSON/TS statis dan komponen client.
 - Konten proyek hanya di `src/data/projects.ts` (tipe di `src/data/project-types.ts`). Profil di `src/data/profile.ts`, identitas di `src/data/site.ts`. **Komponen tidak boleh hardcode fakta proyek.**
 - Direktori proyek asli (`C:\Users\Hakim\Documents\Freelance\*` selain folder ini) **read-only**. Jangan commit, salin utuh, atau ubah isinya.
-- Deploy: Cloudflare Pages. `main` = production, branch lain = preview. Tanpa Functions, tanpa Worker, tanpa `_redirects` yang tidak perlu.
+- Deploy production dari `main` lewat integrasi Git Cloudflare Pages. Tanpa Functions, tanpa Worker, tanpa `_redirects` yang tidak perlu.
 - Batas Pages: 20.000 file per deploy, 25 MiB per file. Jangan menambah dependensi besar atau aset tanpa kompresi.
 - PDF asli di root tidak diubah. Yang dipublikasikan hanya salinan di `public/farhan-nur-hakim-portfolio.pdf`.
