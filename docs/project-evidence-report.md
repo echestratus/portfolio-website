@@ -15,7 +15,7 @@ The website never prints these numbers. It states the evidence in plain language
 | Project | Level | Public deployment | Public repo | Visual evidence | Notes |
 |---|---|---|---|---|---|
 | 7Oz Espresso | 1 | https://7oz-espresso.com | Yes | Live homepage capture | Staff dashboard is private |
-| QRJA | 1 | https://qrja.id/id | No | 4 public preview captures | In development. The author confirmed the previous Job Talentio launch was cancelled. Indonesia, Uzbekistan and Kazakhstan are planned markets. |
+| QRJA | 1 | https://qrja.id/id | No | 4 preview captures and 2 product videos | In development. The author confirmed the previous Job Talentio launch was cancelled. Indonesia, Uzbekistan and Kazakhstan are planned markets. |
 | Hadith Hotel HMS | 1 | Internal production + staging | No | 6 captures from staging, PII and amounts masked | Repository private; walkthrough on request |
 | Mecca Hotel | 2 | On-site engagement | — | 2 on-site video stills | Field notes and chats support network diagnostics. The author's brief records computer, CCTV, and key-card setup. |
 | EGI Optik IMS | 2 | Internal production | No | 3 captures from production | Limited live data set; repository private |
@@ -61,6 +61,7 @@ The Hadith Hotel infrastructure work is published as a section of the site and a
 - **Portfolio PDF images** (`drite-attire`, `peworld`, `blanja`, `mama-recipe`, `herbcam`, `tenunsantara`, `lobster-monitoring`, `vilert`) were extracted from `Farhan_Nur_Hakim_Portfolio_Summary.pdf`, image by image, then converted to WebP. Their captions state that they come from the portfolio or specification document.
 - **Wireframes were rejected:** `dev-battalion/Spesifikasi Dashboard (1).docx` contains 16 embedded images, but they are placeholder wireframes (grey boxes, empty states) rather than runtime captures, so none were used.
 - **QRJA** (`qrja/`) — four public preview captures from 18 December 2026: candidate homepage at desktop and mobile widths, job search and filters, and the employer landing page.
+- **QRJA walkthroughs** — the owner supplied a 2:49 overview and a 5:57 demo. In the longer demo, vacancy creation starts around 0:30, candidate search at 1:13, CV scoring at 1:47, QRistie at 2:49, and QR recruitment at 4:10. These are demonstrations of product functionality. The registration email is masked in the web copy. Both files retain the complete timeline and have Indonesian and English WebVTT tracks.
 - **Mecca Hotel** (`mecca-hotel/`) uses a server-room walkthrough still at 01:48 and a room key-card test still at 00:16.8. Both were extracted from December 2026 on-site recordings. The CCTV recording was reviewed as evidence for playback testing.
 - No image was generated, mocked up, or edited to hide missing functionality. No stock photography is presented as a product screenshot.
 - Project screenshots are WebP files up to 1800 px wide. QRJA captures use quality 86 to keep interface text readable.
@@ -84,7 +85,7 @@ Screenshots of client systems were reviewed before publication. Mecca Hotel's pu
 | "Built VILERT's RBAC, CSV export, and WhatsApp alerts" | The specification describes all three. Alerting **is** implemented (Twilio WhatsApp, Gmail, Telegram); CSV export and the three-role model are not. The page states exactly which parts exist. |
 | "Developed Hotel Kampoeng Indonesia" | No attributable Git evidence. Project excluded. |
 | "Built EGI Optics" | Only three theme/content commits. Page describes a theme-and-content contribution. |
-| "Sole developer of QRJA" | The current private monorepo has multiple contributors. The case study names Farhan's verified deployment, responsive UI, and accessibility work. |
+| "Sole developer of QRJA" | The current private monorepo has multiple contributors. The case study separates the team's AI and interview features from Farhan's verified work on CV processing, search, recruiter tools, support, payments, accessibility and deployment. |
 | "Led Smart Camera Lobster" | Team final project; individual contribution not documented. Page says "team contributor". |
 | "Deployed to production" for internal systems | Sign-in pages are public but the systems are internal. Pages say "internal / restricted" and omit the URL. |
 | Numerical skill percentages | No defensible basis. Not used. |

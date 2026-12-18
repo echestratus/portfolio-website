@@ -13,9 +13,11 @@ import {
   Info,
   Layers,
   Mail,
+  Play,
   ShieldCheck,
   UserRound,
 } from "lucide-react";
+import { ProjectVideos } from "@/components/project-videos";
 import { ProjectCard } from "@/components/project-card";
 import { Reveal } from "@/components/reveal";
 import { getProjectBySlug, getRelatedProjects, projects } from "@/data/projects";
@@ -104,7 +106,10 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     Boolean(project.links.extra?.length);
   const confidentiality = confidentialityLabel(project);
   const cover = project.cover ?? project.evidence.screenshots[0];
-  const gallery = project.evidence.screenshots.filter((image) => image.src !== cover?.src);
+  const videos = project.evidence.videos;
+  const gallery = videos?.length
+    ? project.evidence.screenshots
+    : project.evidence.screenshots.filter((image) => image.src !== cover?.src);
   const inDevelopment = project.status === "In development";
   const fieldDocumentation = project.evidence.source === "field-documentation";
   const requestAccess =
@@ -177,6 +182,15 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                   >
                     <ExternalLink className="h-4 w-4" aria-hidden="true" />
                     {inDevelopment ? "View site preview" : "Visit live site"}
+                  </a>
+                )}
+                {!!videos?.length && (
+                  <a
+                    href="#walkthrough"
+                    className="inline-flex h-11 items-center gap-2 rounded-full border border-line-strong bg-surface px-4 text-sm font-medium transition-colors hover:border-accent/50 sm:h-10"
+                  >
+                    <Play className="h-4 w-4" aria-hidden="true" />
+                    Watch demos
                   </a>
                 )}
                 {project.links.github && (
@@ -266,7 +280,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </div>
       </div>
 
-      {cover && (
+      {videos?.length ? (
+        <ProjectVideos videos={videos} />
+      ) : cover && (
         <div className="mx-auto mt-10 max-w-6xl px-5 sm:mt-14 sm:px-8">
           <Reveal>
             <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-line bg-surface-2">

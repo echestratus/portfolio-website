@@ -64,7 +64,7 @@ export const employment = [
     highlights: [
       "Delivered 15+ corporate websites across EGI Resources and its subsidiaries.",
       "Contributed to Hadith Hotel HMS, the EGI Optik inventory system, and the 7Oz Espresso platform.",
-      "Developing QRJA, a job portal and applicant tracking system planned for Indonesia, Uzbekistan, and Kazakhstan.",
+      "Developing QRJA for Indonesia, Uzbekistan, and Kazakhstan. Built CV import, job search, and private support tickets with attachment scanning, and automated deployment checks.",
     ],
     technologies: ["Next.js", "React", "NestJS", "Go", "PostgreSQL", "Docker", "Nginx"],
     href: "/projects/",
@@ -248,7 +248,7 @@ export const projectWork = [
     title: "QRJA",
     organization: "PT EGI Resources — IT project",
     description:
-      "Multilingual recruitment platform in the final stages of research and development. Worked on CV import and matching in the earlier Job Talentio version, then on release automation, responsive layouts, and accessibility for QRJA.",
+      "Multilingual hiring platform in development. Built CV import, matching, and recruiter analytics in Job Talentio. Added support tickets, payment verification, and deployment checks for QRJA.",
     technologies: ["Next.js", "NestJS", "PostgreSQL", "Meilisearch"],
     href: "/projects/qrja/",
   },

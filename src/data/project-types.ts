@@ -15,6 +15,16 @@ export interface ProjectImage {
   caption?: string;
 }
 
+export interface ProjectVideo {
+  title: string;
+  description: string;
+  duration: string;
+  size: string;
+  src: string;
+  poster: string;
+  subtitles: { src: string; language: string; label: string }[];
+}
+
 export interface ArchitectureLayer {
   label: string;
   detail: string;
@@ -45,6 +55,7 @@ export interface Project {
     level: EvidenceLevel;
     source?: "field-documentation";
     screenshots: ProjectImage[];
+    videos?: ProjectVideo[];
     note?: string;
   };
   links: {

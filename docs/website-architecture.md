@@ -24,7 +24,7 @@ Cloudflare Pages can run Next.js SSR through the OpenNext adapter, but that requ
 - Every route is pre-rendered at build time.
 - Images are pre-sized WebP files served directly (`images.unoptimized = true` because the Next.js optimizer needs a server).
 - There are no API routes, middleware, cookies, or dynamic search parameters that require a server.
-- The whole deployment is a folder of HTML, CSS, JS, images, and one PDF.
+- The whole deployment is a folder of HTML, CSS, JS, images, videos, WebVTT tracks and two PDFs.
 
 ## Routes
 
@@ -71,6 +71,7 @@ src/
     utils.ts
 public/
   images/projects/...     WebP project screenshots
+  videos/qrja/...         MP4 walkthroughs, WebP posters and WebVTT subtitles
   farhan-nur-hakim-resume.pdf
   farhan-nur-hakim-portfolio.pdf
   favicon.svg
@@ -108,7 +109,8 @@ Key rules enforced by the model:
 - No web font downloads.
 - No third-party scripts, analytics, or embeds.
 - Project images are WebP at ≤1800 px and are lazy-loaded by `next/image` by default (priority only on the hero card and detail cover).
-- Measured export: **203 files, 12.3 MB total**, of which 4.3 MB are the two generated PDFs.
+- Measured export on 18 December 2026: **211 files, 55.8 MB total**. The two MP4s account for 40.7 MB on disk.
+- Project videos use native playback and two WebP posters (93 kB combined). The dialog mounts one video after a visitor chooses it. Closing the dialog unmounts the video. Direct MP4 links also work without JavaScript. MP4s use 720p H.264 at 24 fps, mono AAC and a front-loaded index for progressive playback. The PDFs link to the video section.
 - Static HTML means no server round trip beyond the CDN edge.
 
 ## SEO

@@ -46,7 +46,10 @@ Where a claim could only be supported by the PDF, the project page says so in it
 
 - **Reverified 18 December 2026:** the [Indonesian homepage](https://qrja.id/id), public job search, and employer landing page returned HTTP 200. All four screenshots were captured from these pages without signing in. The English, Russian, and Uzbek homepages also returned HTTP 200.
 - **Source evidence:** the current private monorepo's production-branch manifests, routes, and release configuration establish the Next.js 15 / React 19 apps, NestJS 11 API, PostgreSQL / Prisma, Meilisearch, Redis, BullMQ, and Socket.IO. The source also supports CV tools, applicant tracking, matching, and AI-assisted screening.
-- **Verified contribution:** author-filtered production history supports hosting separation, release verification, mobile navigation and search filters, keyboard accessibility, and localized PWA entry points. Screening is documented as a team feature.
+- **Source audit, 18 December 2026.** The local main commit matched the remote main ref. The HR workflow, screening, job QR, LPK, messaging, support and billing modules, Prisma models and user-supplied demonstrations support the product description. The demo illustrates a hiring scenario. Its example counts are not adoption metrics.
+- **Team features.** Smart HR drafts and CV scoring, printable job QR codes, live and text QRistie interviews, transcripts, separate assessment scores, offer documents, onboarding and training institute portals are documented at product level. Integrations describe implemented options, without implying active partnerships or a public launch.
+- **Personal contributions.** Reviewed non-merge history for Farhan Nur Hakim and echestratus, separating inherited Job Talentio work from the current QRJA implementation. The earlier work covers the CV builder, queued parsing and local fallback, matching, typo-tolerant search with index recovery, localization, verification, reporting, screening questions, alerts, Telegram, and account controls.
+- **QRJA contributions.** Change history and code confirm private Help Center conversations and isolated attachment checks, face setup and countdown, inbox delivery, mobile navigation, keyboard accessibility, localized PWA entry points, payment callback verification, staged deployment checks, retention policy, admin hosting and certificate renewal. The portfolio groups related changes by responsibility.
 - **Project history:** the source application metadata and production release confirm the rename from Cari Kerja to QRJA and the move to qrja.id. The QRJA repository was imported from Job Talentio. Separate code repositories document different stages of the same product. Links and screenshots from the earlier Vue / Express implementation were retired from the case study.
 
 ### EGI Optik Inventory System
@@ -162,7 +165,7 @@ The author confirmed that the software role at EGI Resources is ongoing, so the 
 
 ### PDF audit on 18 December 2026
 
-- Converted contact details and project references to explicit PDF link annotations. Verified every annotation against its HTML anchor after export. The resume contains 13 links and the portfolio contains 36. Both link directly to QRJA in the EGI Resources experience and to its portfolio case study in the project list.
+- Converted contact details and project references to explicit PDF link annotations. Verified every annotation against its HTML anchor after export. The resume contains 14 links and the portfolio contains 37. Both include a link to the QRJA video section. Both link directly to QRJA in the EGI Resources experience and to its portfolio case study in the project list.
 - Verified that the portfolio's 18 project links open the corresponding case study. The QRJA preview replaces the former staging and repository links. Email and telephone links were checked against the documented contact values.
 - Aligned the EGI Resources software role title with the website, removed the unverified duration and WordPress delivery counts from the resume, and dated the QRJA and inventory visuals to December and November 2026 respectively.
 

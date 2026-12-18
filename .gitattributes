@@ -6,6 +6,7 @@
 *.mjs text eol=lf
 
 # Binary assets
+*.mp4 binary
 *.pdf binary
 *.png binary
 *.webp binary

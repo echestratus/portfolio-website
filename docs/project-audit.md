@@ -38,7 +38,7 @@ The PDF's project names were preserved. The website expands the descriptions wit
 | `humble8` | Multilingual venue site | Next.js 15, next-intl, Tailwind 4 | Live | 9 of 10 commits |
 | `inventory-management-system` | Internal inventory system | Next.js 16, PostgreSQL, Drizzle, Better Auth, S3 | Active, partially deployed | 10 of 22 commits |
 | `job-portal` | Historical umbrella folder with 5 repositories | Vue 3, React, Express, NestJS, PostgreSQL, Elasticsearch | Legacy implementation reviewed in the initial audit | 76 + 37 + 41 + 11 + 4 commits |
-| QRJA | Current job portal and ATS monorepo | Next.js 15, NestJS 11, Prisma, PostgreSQL, Redis, Meilisearch | In development with a public preview on 18 December 2026 | Release automation, responsive UI, and accessibility verified in Git history |
+| QRJA | Current job portal and ATS monorepo | Next.js 15, NestJS 11, Prisma, PostgreSQL, Redis, Meilisearch | In development with a public preview on 18 December 2026 | Help Center, payment verification, inbox, face setup, accessibility, and deployment verified in author history |
 | `job-talentio` | Job portal + ATS monorepo | Next.js 15, NestJS 11, Prisma, PostgreSQL, Redis, Meilisearch | Earlier QRJA work, original launch cancelled | 170 commits, largest contributor |
 
 Additional folder: `Documents\DriteAttire` contains brand assets and a reference PDF, confirming the client project described in the PDF but no application source.
