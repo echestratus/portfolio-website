@@ -63,7 +63,8 @@ export const employment = [
       "Built and maintained the group's web estate: the corporate holding site, a defence-optics subsidiary site, three hospitality brand sites, a cafe platform, and internal operational systems for a hotel and an optics inventory division.",
     highlights: [
       "Delivered 15+ corporate websites across EGI Resources and its subsidiaries.",
-      "Shipped production systems: Hadith Hotel HMS, EGI Optik inventory, Job Talentio, QRJA, and the 7Oz Espresso platform.",
+      "Contributed to Hadith Hotel HMS, the EGI Optik inventory system, and the 7Oz Espresso platform.",
+      "Developing QRJA, a job portal and applicant tracking system planned for Indonesia, Uzbekistan, and Kazakhstan.",
     ],
     technologies: ["Next.js", "React", "NestJS", "Go", "PostgreSQL", "Docker", "Nginx"],
     href: "/projects/",
@@ -244,12 +245,12 @@ export const skillGroups = [
 export const projectWork = [
   {
     period: "2026",
-    title: "Job Talentio",
+    title: "QRJA",
     organization: "PT EGI Resources — IT project",
     description:
-      "Job portal and lightweight ATS for the Uzbek market. Candidate, recruiter, and admin surfaces, CV import, weighted matching, Telegram integration, and search.",
+      "Multilingual recruitment platform in the final stages of research and development. Worked on CV import and matching in the earlier Job Talentio version, then on release automation, responsive layouts, and accessibility for QRJA.",
     technologies: ["Next.js", "NestJS", "PostgreSQL", "Meilisearch"],
-    href: "/projects/job-talentio/",
+    href: "/projects/qrja/",
   },
   {
     period: "2026",
@@ -277,15 +278,6 @@ export const projectWork = [
       "Cafe platform with a public website, staff dashboard, and Go API. Reservations, loyalty, content management, and containerized releases.",
     technologies: ["Go", "Fiber", "Next.js", "PostgreSQL"],
     href: "/projects/7oz-espresso/",
-  },
-  {
-    period: "2026",
-    title: "QRJA",
-    organization: "PT EGI Resources — IT project",
-    description:
-      "Live Indonesian job portal with job search, CV tools, and applicant tracking. Contributed to release automation, responsive layouts, and accessibility.",
-    technologies: ["Next.js", "NestJS", "PostgreSQL", "Meilisearch"],
-    href: "/projects/qrja/",
   },
   {
     period: "2026",

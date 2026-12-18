@@ -15,7 +15,10 @@ const stats = [
   { label: "Case studies", value: projects.length.toString().padStart(2, "0") },
   {
     label: "Live deployments",
-    value: projects.filter((project) => project.links.liveDemo).length.toString().padStart(2, "0"),
+    value: projects
+      .filter((project) => project.status === "Live" && project.links.liveDemo)
+      .length.toString()
+      .padStart(2, "0"),
   },
   {
     label: "Public repositories",

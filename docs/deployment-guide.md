@@ -31,7 +31,7 @@ The build must produce:
 out/
   index.html
   projects/index.html
-  projects/job-talentio/index.html
+  projects/qrja/index.html
   404.html
   _headers
   farhan-nur-hakim-resume.pdf
@@ -177,7 +177,8 @@ The export was tested with `wrangler pages dev out` (Wrangler 4.158.0) before de
 |---|---|
 | `GET /` | 200 |
 | `GET /projects/` | 200 |
-| `GET /projects/job-talentio/` | 200 |
+| `GET /projects/qrja/` | 200 |
+| `GET /projects/job-talentio/` and `GET /projects/cari-kerja/` | 301 → `/projects/qrja/` |
 | `GET /projects` | 308 → `/projects/` |
 | `GET /nope/` | 404 with the custom `404.html` |
 | `GET /sitemap.xml`, `/robots.txt` | 200 |

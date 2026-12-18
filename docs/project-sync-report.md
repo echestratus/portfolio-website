@@ -46,7 +46,7 @@ No source file inside the original project directories was modified, created, or
 
 On 25 November 2026, the current Cari Kerja monorepo was inspected read-only. The private remote's production branch matched the production ref available locally. The public site was verified independently and provided the replacement screenshots.
 
-On 18 December 2026, the application metadata and release history confirmed the new name QRJA and production domain qrja.id. The screenshots were refreshed from the public site. Cloudflare Pages redirects the old case study URL to `/projects/qrja/` for previously shared links and PDFs.
+On 18 December 2026, the application metadata and release history confirmed the new name QRJA and public preview domain qrja.id. The screenshots were refreshed from the public site. Cloudflare Pages redirects the former Cari Kerja and Job Talentio case study URLs to `/projects/qrja/` for previously shared links and PDFs.
 
 ## Safety notes
 

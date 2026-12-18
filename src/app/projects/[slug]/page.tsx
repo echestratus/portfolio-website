@@ -105,6 +105,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const confidentiality = confidentialityLabel(project);
   const cover = project.cover ?? project.evidence.screenshots[0];
   const gallery = project.evidence.screenshots.filter((image) => image.src !== cover?.src);
+  const inDevelopment = project.status === "In development";
   const fieldDocumentation = project.evidence.source === "field-documentation";
   const requestAccess =
     !fieldDocumentation &&
@@ -175,7 +176,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-4 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover sm:h-10"
                   >
                     <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                    Visit live site
+                    {inDevelopment ? "View site preview" : "Visit live site"}
                   </a>
                 )}
                 {project.links.github && (
@@ -227,7 +228,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </p>
             <div className="mt-5 space-y-5">
               {project.organization && (
-                <MetaItem icon={Building2} label="Delivered for" value={project.organization} />
+                <MetaItem
+                  icon={Building2}
+                  label={inDevelopment ? "Organization" : "Delivered for"}
+                  value={project.organization}
+                />
               )}
               {project.role && <MetaItem icon={UserRound} label="Role" value={project.role} />}
               {project.year && <MetaItem icon={CalendarDays} label="Period" value={project.year} />}
@@ -492,7 +497,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                   <dt className="text-xs text-muted">Availability</dt>
                   <dd className="max-w-[60%] text-right text-xs font-medium">
                     {project.links.liveDemo
-                      ? "Public deployment"
+                      ? inDevelopment
+                        ? "Public preview"
+                        : "Public deployment"
                       : fieldDocumentation
                         ? "On-site engagement"
                         : project.confidentiality === "restricted"

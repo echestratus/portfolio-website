@@ -18,9 +18,9 @@ Where a claim could only be supported by the PDF, the project page says so in it
 
 ## Project-by-project verification
 
-### Job Talentio
+### Job Talentio (earlier QRJA development work)
 
-- **Verified:** monorepo layout (`apps/api`, `apps/web`, `apps/admin`, `packages/shared`); NestJS 11, Prisma 6, PostgreSQL, Redis/BullMQ, Meilisearch; public repository; live site.
+- **Verified:** monorepo layout (`apps/api`, `apps/web`, `apps/admin`, `packages/shared`); NestJS 11, Prisma 6, PostgreSQL, Redis/BullMQ, Meilisearch; public repository and a staging build at the original audit.
 - **Verified features:** CV import and parsing, matching, ATS pipeline, Telegram integration, PWA, employer verification, admin moderation. Commit subjects and route trees support each.
 - **Contribution:** 170 commits, the largest single author count.
 - **Refreshed:** six screenshots captured from the staging build in November 2026, replacing the older PDF visuals.
@@ -41,10 +41,13 @@ Where a claim could only be supported by the PDF, the project page says so in it
 
 ### QRJA
 
+- **Author clarification, 18 December 2026.** EGI's original Uzbekistan launch as Job Talentio did not proceed. Work continued as QRJA. The author describes late-stage research and development with Indonesia planned first, followed by Uzbekistan and Kazakhstan at undetermined dates. No launch is confirmed.
+- **Publication.** Count one case study. Label the public link as a preview, exclude it from live deployment totals, and redirect the two former case study paths to QRJA. Keep internal estimates out of public copy.
+
 - **Reverified 18 December 2026:** the [Indonesian homepage](https://qrja.id/id), public job search, and employer landing page returned HTTP 200. All four screenshots were captured from these pages without signing in. The English, Russian, and Uzbek homepages also returned HTTP 200.
 - **Source evidence:** the current private monorepo's production-branch manifests, routes, and release configuration establish the Next.js 15 / React 19 apps, NestJS 11 API, PostgreSQL / Prisma, Meilisearch, Redis, BullMQ, and Socket.IO. The source also supports CV tools, applicant tracking, matching, and AI-assisted screening.
 - **Verified contribution:** author-filtered production history supports hosting separation, release verification, mobile navigation and search filters, keyboard accessibility, and localized PWA entry points. Screening is documented as a team feature.
-- **Project history:** the source application metadata and production release confirm the rename from Cari Kerja to QRJA and the move to qrja.id. The QRJA codebase was imported from Job Talentio and is maintained and deployed independently. Links and screenshots from the earlier Vue / Express implementation were retired from the case study.
+- **Project history:** the source application metadata and production release confirm the rename from Cari Kerja to QRJA and the move to qrja.id. The QRJA repository was imported from Job Talentio. Separate code repositories document different stages of the same product. Links and screenshots from the earlier Vue / Express implementation were retired from the case study.
 
 ### EGI Optik Inventory System
 
@@ -140,7 +143,7 @@ Company attribution for each project comes from the author's brief and is stored
 
 | Employer | Projects and sites |
 |---|---|
-| PT EGI Resources | Holding site, Job Talentio, QRJA, Hadith Hotel HMS, Mecca Hotel IT infrastructure, 7Oz Espresso, Saji Nusantara, Humble 8, Hotel Kampoeng Indonesia |
+| PT EGI Resources | Holding site, QRJA (formerly Job Talentio), Hadith Hotel HMS, Mecca Hotel IT infrastructure, 7Oz Espresso, Saji Nusantara, Humble 8, Hotel Kampoeng Indonesia |
 | PT EGI Resources — EGI Optik Indonesia (defence subholding) | EGI Optics, EGI Optik Inventory System |
 | PT AGAT Netcentric | Combat management system work (skills and experience only) |
 | Nextgen Innotech Solutions | Procurement work (experience only) |
@@ -154,14 +157,14 @@ The author confirmed that the software role at EGI Resources is ongoing, so the 
 
 - `documents/resume.html` → `public/farhan-nur-hakim-resume.pdf`: single column, no tables, no text boxes, no images, standard sans-serif, selectable text. Verified by extracting the PDF text layer.
 - `documents/portfolio.html` → `public/farhan-nur-hakim-portfolio.pdf`: ten A4 pages with images and selectable text, including the Mecca Hotel field case study.
-- Both files are rebuilt by `npm run build:documents`. The resume includes selected projects, and the portfolio index covers all 19 published case studies. Both use the website's employer mapping and contact details.
+- Both files are rebuilt by `npm run build:documents`. The resume includes selected projects, and the portfolio index covers all 18 published case studies. Both use the website's employer mapping and contact details.
 - The digital infrastructure summary is described without addresses, hostnames, or credentials in all three places.
 
 ### PDF audit on 18 December 2026
 
-- Converted contact details and project references to explicit PDF link annotations. Verified every annotation against its HTML anchor after export. The resume contains 14 links and the portfolio contains 38. Both link directly to QRJA in the EGI Resources experience and to its portfolio case study in the project list.
-- Verified that the portfolio's 19 project links open the corresponding case study. Confirmed that the Job Talentio staging demo, 7Oz Espresso public site, and public GitHub destinations resolve. Email and telephone links were checked against the documented contact values.
-- Aligned the EGI Resources software role title with the website, removed the unverified duration and WordPress delivery counts from the resume, and dated the Job Talentio and inventory visuals to their November 2026 captures.
+- Converted contact details and project references to explicit PDF link annotations. Verified every annotation against its HTML anchor after export. The resume contains 13 links and the portfolio contains 36. Both link directly to QRJA in the EGI Resources experience and to its portfolio case study in the project list.
+- Verified that the portfolio's 18 project links open the corresponding case study. The QRJA preview replaces the former staging and repository links. Email and telephone links were checked against the documented contact values.
+- Aligned the EGI Resources software role title with the website, removed the unverified duration and WordPress delivery counts from the resume, and dated the QRJA and inventory visuals to December and November 2026 respectively.
 
 ## Bundle content checks
 

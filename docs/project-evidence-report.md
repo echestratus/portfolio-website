@@ -14,9 +14,8 @@ The website never prints these numbers. It states the evidence in plain language
 
 | Project | Level | Public deployment | Public repo | Visual evidence | Notes |
 |---|---|---|---|---|---|
-| Job Talentio | 1 | https://staging.jobtalent.io/en (public staging demo) | Yes | 6 captures from the staging build | Job listings shown as captured |
 | 7Oz Espresso | 1 | https://7oz-espresso.com | Yes | Live homepage capture | Staff dashboard is private |
-| QRJA | 1 | https://qrja.id/id | No | 4 public production captures | HTTP 200 verified 18 December 2026. Technical details and individual contributions checked against the private monorepo. |
+| QRJA | 1 | https://qrja.id/id | No | 4 public preview captures | In development. The author confirmed the previous Job Talentio launch was cancelled. Indonesia, Uzbekistan and Kazakhstan are planned markets. |
 | Hadith Hotel HMS | 1 | Internal production + staging | No | 6 captures from staging, PII and amounts masked | Repository private; walkthrough on request |
 | Mecca Hotel | 2 | On-site engagement | — | 2 on-site video stills | Field notes and chats support network diagnostics. The author's brief records computer, CCTV, and key-card setup. |
 | EGI Optik IMS | 2 | Internal production | No | 3 captures from production | Limited live data set; repository private |
@@ -57,12 +56,11 @@ The Hadith Hotel infrastructure work is published as a section of the site and a
 ## Screenshot provenance
 
 - **Live captures** (`egi-resources`, `egi-optics`, `7oz-cafe`, `humble8`, `saji-nusantara`) were captured with headless Chrome in November 2026 from the public URLs listed above.
-- **Job Talentio** (`job-talentio/`) — six captures from `staging.jobtalent.io/en` in November 2026: homepage, job search, job detail, employer landing, company directory, and registration. These replace the older PDF screenshots.
 - **Hadith Hotel HMS** (`hadith-hms/`) — six captures from the staging deployment (`stage-hms.egiresources.com`) using a temporary OWNER account that was created for the capture and deleted immediately afterwards: rooms, housekeeping, reservations, warehouse, purchasing, and assets.
 - **EGI Optik IMS** (`egi-ims/`) — three captures from the production deployment using a temporary admin account that was created for the capture and deleted immediately afterwards: scan workstation, barcode labels, and sign-in.
 - **Portfolio PDF images** (`drite-attire`, `peworld`, `blanja`, `mama-recipe`, `herbcam`, `tenunsantara`, `lobster-monitoring`, `vilert`) were extracted from `Farhan_Nur_Hakim_Portfolio_Summary.pdf`, image by image, then converted to WebP. Their captions state that they come from the portfolio or specification document.
 - **Wireframes were rejected:** `dev-battalion/Spesifikasi Dashboard (1).docx` contains 16 embedded images, but they are placeholder wireframes (grey boxes, empty states) rather than runtime captures, so none were used.
-- **QRJA** (`qrja/`) — four public production captures from 18 December 2026: candidate homepage at desktop and mobile widths, job search and filters, and the employer landing page.
+- **QRJA** (`qrja/`) — four public preview captures from 18 December 2026: candidate homepage at desktop and mobile widths, job search and filters, and the employer landing page.
 - **Mecca Hotel** (`mecca-hotel/`) uses a server-room walkthrough still at 01:48 and a room key-card test still at 00:16.8. Both were extracted from December 2026 on-site recordings. The CCTV recording was reviewed as evidence for playback testing.
 - No image was generated, mocked up, or edited to hide missing functionality. No stock photography is presented as a product screenshot.
 - Project screenshots are WebP files up to 1800 px wide. QRJA captures use quality 86 to keep interface text readable.
@@ -101,6 +99,6 @@ Screenshots of client systems were reviewed before publication. Mecca Hotel's pu
 
 ## PDF review on 18 December 2026
 
-- The portfolio PDF links to the public [Job Talentio staging demo](https://staging.jobtalent.io/en). Its screenshots record the November 2026 staging build. Vacancy counts are specific to that capture.
+- The portfolio PDF features the [QRJA preview](https://qrja.id/id). The earlier Job Talentio work appears in the project history. The old staging screenshots and repository links have been retired.
 - The EGI Optik Inventory System screenshots show the production data set available during the November 2026 audit.
-- The PDFs describe the five EGI Resources systems as operational platforms and list the author's role as Full Stack Web Developer, alongside IT Support and Infrastructure. The portfolio index links to the website case study for each documented project.
+- The PDFs describe QRJA as in development and list the author's role as Full Stack Web Developer, alongside IT Support and Infrastructure. The portfolio index links to the website case study for each documented project.

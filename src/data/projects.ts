@@ -4,127 +4,113 @@ import type { Project } from "@/data/project-types";
  * Central project catalog.
  *
  * Every entry is derived from the local source repositories, the portfolio PDF
- * (Farhan_Nur_Hakim_Portfolio_Summary.pdf), or a live deployment checked in
- * November 2026. Optional fields are omitted rather than invented. Repository
- * and deployment links are only present when they resolve publicly.
+ * (Farhan_Nur_Hakim_Portfolio_Summary.pdf), the author's brief, or verified
+ * deployments. Repository and deployment links must resolve publicly.
  */
 export const projects: Project[] = [
   {
-    id: "job-talentio",
-    slug: "job-talentio",
-    title: "Job Talentio",
-    tagline: "Job portal and lightweight ATS for the Uzbekistan market",
+    id: "qrja",
+    slug: "qrja",
+    title: "QRJA",
+    tagline: "Multilingual job portal and applicant tracking system",
     shortDescription:
-      "Multilingual hiring platform connecting candidates, recruiters, and moderators — with CV import, weighted matching, and a recruiter pipeline.",
+      "In development for Indonesia, Uzbekistan, and Kazakhstan. Candidates can build a CV and apply for jobs. Recruiters can review applications and schedule interviews.",
     overview:
-      "Job Talentio is a job portal and lightweight applicant tracking system built for the Uzbekistan market. Separate experiences serve candidates, recruiters, and super-admins, with content localized in Uzbek, Russian, and English. The product covers job discovery, résumé building, candidate matching, hiring pipelines, messaging, and moderation.",
+      "At PT EGI Resources, I worked on an early version called Job Talentio for a planned launch in Uzbekistan. That launch did not go ahead. Our team continued development under the name QRJA. Research and development are nearing completion, and the product has yet to launch. Indonesia is the first planned market. Launch dates for Uzbekistan and Kazakhstan remain open.",
     category: ["Full Stack", "Enterprise"],
     technologies: [
       "Next.js",
       "NestJS",
+      "React",
       "PostgreSQL",
       "Prisma",
+      "TypeScript",
+      "Meilisearch",
       "Redis",
       "BullMQ",
-      "Meilisearch",
-      "TypeScript",
+      "Socket.IO",
+      "Docker",
     ],
     features: [
-      "Job search with category, city, company, and industry discovery",
-      "Candidate profiles and a guided résumé builder",
-      "Recruiter applicant-tracking pipeline with screening questions",
-      "Weighted candidate–job matching across skills, title, experience, location, education, and language",
-      "CV import with parsing, OCR, and on-demand translation",
-      "Recruiter–candidate chat, notifications, and job alerts",
-      "Telegram sign-in, channel posting, and alert delivery",
-      "Super-admin moderation for companies, jobs, verifications, and reports",
+      "Public job search by keyword and location, with experience and work-mode filters",
+      "Candidate profiles, a CV builder, and parsing for uploaded résumés",
+      "Recruiter workspace for job publishing, candidate matching, and application tracking",
+      "AI-assisted screening and interview workflows",
+      "Real-time messaging between candidates and recruiters",
+      "Indonesian, English, Russian, and Uzbek locale options",
     ],
-    problem:
-      "The Uzbek hiring market needed a local-first platform that handles Uzbek, Russian, and English content, supports recruiters without a heavyweight ATS, and gives candidates a credible way to present their experience.",
-    solution:
-      "A pnpm monorepo with a NestJS API, separate Next.js apps for the public portal and the admin console, and shared Zod contracts. Search is backed by Meilisearch with self-healing fallback, background work runs through Redis/BullMQ, and documents live in S3-compatible storage.",
     architecture: {
       summary:
-        "Separate web and admin clients share one REST API. The API owns authentication, matching, CV processing, billing, and moderation, with Redis workers for alerts and search indexing.",
+        "A pnpm monorepo contains the public portal, admin console, and API, with shared validation and business logic. The applications run in separate containerized staging and production environments.",
       layers: [
         {
           label: "Clients",
-          detail: "Next.js web app (candidate + recruiter) and Next.js admin console",
+          detail: "Next.js 15 and React 19 for the public portal, recruiter workspace, and admin console",
         },
         {
           label: "API",
-          detail: "NestJS REST modules: auth, jobs, profiles, applications, matching, chat, billing, admin",
+          detail: "NestJS 11 modules for jobs, profiles, applications, matching, and screening",
         },
         {
           label: "Data",
-          detail: "PostgreSQL via Prisma · Meilisearch index · S3/MinIO document storage",
+          detail: "PostgreSQL with Prisma for persistent data and Meilisearch for job search",
         },
         {
-          label: "Background work",
-          detail: "Redis + BullMQ for alerts, translation, and search index repairs",
+          label: "Background jobs and messaging",
+          detail: "Redis and BullMQ for queued work, with Socket.IO for real-time chat",
         },
         {
-          label: "Integrations",
-          detail: "Telegram bot and OAuth, SMTP/Resend email, translation providers",
+          label: "Delivery",
+          detail: "Docker and GitHub Actions with staging verification before production releases",
         },
       ],
     },
     contributions: [
-      "Built candidate-facing flows including CV import, job matching, saved searches, and alerts.",
-      "Implemented recruiter tooling: hiring funnel, response-time reporting, application sources, and interview stages.",
-      "Added Telegram integration for sign-in, job sharing, channel posts, and alert delivery.",
-      "Worked on multilingual search and job-title filtering, including stale-index recovery.",
-      "Shipped the installable PWA experience, legal pages, and staging readiness checks.",
+      "Built CV import, candidate matching, saved searches, and alerts for the earlier Job Talentio version.",
+      "Developed recruiter tools for tracking applications and interviews, and integrated Telegram sign-in and job alerts in that version.",
+      "Separated QRJA’s staging and production environments and automated release checks.",
+      "Improved mobile navigation, job search filters, and candidate and recruiter workspaces.",
+      "Improved keyboard accessibility and aligned accessible names with visible labels for navigation and job actions.",
+      "Localized PWA entry points and improved landscape layouts.",
     ],
-    status: "Live",
+    status: "In development",
     year: "2026",
-    role: "Fullstack developer — web, API, and admin",
+    role: "Full Stack Web Developer — web, API, deployment, and accessibility",
     organization: "PT EGI Resources — IT project",
     evidence: {
       level: 1,
       screenshots: [
         {
-          src: "/images/projects/job-talentio/home.webp",
-          alt: "Job Talentio candidate homepage with search and featured jobs",
+          src: "/images/projects/qrja/home.webp",
+          alt: "QRJA candidate homepage with keyword and location search",
           caption: "Candidate homepage",
         },
         {
-          src: "/images/projects/job-talentio/job-discovery.webp",
-          alt: "Job search results with category, city, and work-mode filters",
-          caption: "Job discovery with filters",
+          src: "/images/projects/qrja/jobs.webp",
+          alt: "QRJA mobile job search panel with work mode and experience filters",
+          caption: "Mobile job search and filters",
         },
         {
-          src: "/images/projects/job-talentio/job-detail.webp",
-          alt: "Job detail page with requirements, benefits, and apply action",
-          caption: "Job detail and application entry point",
+          src: "/images/projects/qrja/employers.webp",
+          alt: "QRJA employer page with candidate search and a button to publish a vacancy",
+          caption: "Employer landing page",
         },
         {
-          src: "/images/projects/job-talentio/employers.webp",
-          alt: "Employers landing page for companies that post vacancies",
-          caption: "Employer acquisition page",
-        },
-        {
-          src: "/images/projects/job-talentio/companies.webp",
-          alt: "Company directory listing employers on the platform",
-          caption: "Company directory",
-        },
-        {
-          src: "/images/projects/job-talentio/registration.webp",
-          alt: "Candidate registration screen",
-          caption: "Candidate registration",
+          src: "/images/projects/qrja/home-mobile.webp",
+          alt: "QRJA keyword and location search stacked on a mobile screen",
+          caption: "Mobile candidate homepage",
         },
       ],
-      note: "Publicly accessible staging deployment at staging.jobtalent.io, which is the environment currently exposed for the platform. It carries 252 published vacancies across hospitality, IT, sales, and finance categories. The repository is public.",
+      note: "These screenshots show the QRJA preview on 18 December 2026. Vacancy counts reflect the preview at the time of capture.",
     },
     links: {
-      github: "https://github.com/EGI-HOLDING/job-talentio",
-      liveDemo: "https://staging.jobtalent.io",
+      liveDemo: "https://qrja.id/id",
     },
     confidentiality: "public",
     featured: true,
     cover: {
-      src: "/images/projects/job-talentio/home.webp",
-      alt: "Job Talentio candidate homepage",
+      src: "/images/projects/qrja/home.webp",
+      alt: "QRJA candidate homepage with keyword and location search",
     },
   },
   {
@@ -387,108 +373,6 @@ export const projects: Project[] = [
     cover: {
       src: "/images/projects/7oz-cafe/home.webp",
       alt: "7Oz Espresso homepage",
-    },
-  },
-  {
-    id: "qrja",
-    slug: "qrja",
-    title: "QRJA",
-    tagline: "Indonesian job portal and applicant tracking system",
-    shortDescription:
-      "Live recruitment platform with job search and CV tools for candidates, plus job publishing and applicant tracking for employers.",
-    overview:
-      "Candidates can search and apply for jobs, build or upload a CV, and message recruiters. Employers can publish vacancies, search for candidates, and advance applications through screening and interviews. A separate admin console supports platform operations.",
-    category: ["Full Stack", "Enterprise"],
-    technologies: [
-      "Next.js",
-      "NestJS",
-      "React",
-      "PostgreSQL",
-      "Prisma",
-      "Meilisearch",
-      "Redis",
-      "BullMQ",
-      "Socket.IO",
-      "Docker",
-    ],
-    features: [
-      "Public job search by keyword and location, with experience and work-mode filters",
-      "Candidate profiles, a CV builder, and parsing for uploaded résumés",
-      "Recruiter workspace for job publishing, candidate matching, and application tracking",
-      "AI-assisted screening and interview workflows",
-      "Real-time messaging between candidates and recruiters",
-      "Indonesian, English, Russian, and Uzbek locale options",
-    ],
-    architecture: {
-      summary:
-        "A pnpm monorepo contains the public portal, admin console, and API, with shared validation and business logic. The applications run in separate containerized staging and production environments.",
-      layers: [
-        {
-          label: "Clients",
-          detail: "Next.js 15 and React 19 for the public portal, recruiter workspace, and admin console",
-        },
-        {
-          label: "API",
-          detail: "NestJS 11 modules for jobs, profiles, applications, matching, and screening",
-        },
-        {
-          label: "Data",
-          detail: "PostgreSQL with Prisma for persistent data and Meilisearch for job search",
-        },
-        {
-          label: "Background jobs and messaging",
-          detail: "Redis and BullMQ for queued work, with Socket.IO for real-time chat",
-        },
-        {
-          label: "Delivery",
-          detail: "Docker and GitHub Actions with staging verification before production releases",
-        },
-      ],
-    },
-    contributions: [
-      "Separated the hosting environments for QRJA and automated release verification across staging and production.",
-      "Improved mobile navigation, job search filters, and candidate and recruiter workspaces.",
-      "Improved keyboard accessibility and aligned accessible names with visible labels for navigation and job actions.",
-      "Localized PWA entry points and improved landscape layouts.",
-    ],
-    status: "Live",
-    year: "2026",
-    role: "Fullstack contributor — deployment, responsive UI, and accessibility",
-    organization: "PT EGI Resources — IT project",
-    evidence: {
-      level: 1,
-      screenshots: [
-        {
-          src: "/images/projects/qrja/home.webp",
-          alt: "QRJA candidate homepage with keyword and location search",
-          caption: "Candidate homepage",
-        },
-        {
-          src: "/images/projects/qrja/jobs.webp",
-          alt: "QRJA mobile job search panel with work mode and experience filters",
-          caption: "Mobile job search and filters",
-        },
-        {
-          src: "/images/projects/qrja/employers.webp",
-          alt: "QRJA employer page with candidate search and a button to publish a vacancy",
-          caption: "Employer landing page",
-        },
-        {
-          src: "/images/projects/qrja/home-mobile.webp",
-          alt: "QRJA keyword and location search stacked on a mobile screen",
-          caption: "Mobile candidate homepage",
-        },
-      ],
-      note: "Screenshots are from the public production site. The private source repository supports the technical details and contribution history.",
-    },
-    links: {
-      liveDemo: "https://qrja.id/id",
-    },
-    confidentiality: "public",
-    featured: true,
-    cover: {
-      src: "/images/projects/qrja/home.webp",
-      alt: "QRJA candidate homepage with keyword and location search",
     },
   },
   {

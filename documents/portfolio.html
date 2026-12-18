@@ -318,6 +318,20 @@
         border-radius: 5pt;
       }
 
+      .preview-screens {
+        display: grid;
+        grid-template-columns: 4.1fr 1fr 1fr;
+        gap: 3mm;
+        margin-bottom: 5pt;
+      }
+
+      .preview-screens img {
+        width: 100%;
+        height: auto;
+        border: 1px solid #dfe3e6;
+        border-radius: 4pt;
+      }
+
       .field-photos {
         display: grid;
         grid-template-columns: 5fr 2fr;
@@ -428,9 +442,9 @@
           <p class="role">Fullstack Web Developer &amp; Backend Engineer</p>
           <h1>Farhan Nur<br />Hakim</h1>
           <p class="lede">
-            Software engineer building operational web systems for a holding
-            group and its subsidiaries — hotel operations, inventory ledgers,
-            hiring platforms, and the servers they run on.
+            I build web applications for hotel operations, inventory, and
+            recruitment. I also support hotel staff and manage the servers
+            and networks they rely on.
           </p>
           <ul class="chips">
             <li>Next.js</li>
@@ -483,8 +497,8 @@
       </p>
 
       <div class="stat-row">
-        <div class="stat"><b>5</b><span>Operational platforms</span></div>
-        <div class="stat"><b>19</b><span>Documented projects</span></div>
+        <div class="stat"><b>4</b><span>Featured software projects</span></div>
+        <div class="stat"><b>18</b><span>Documented projects</span></div>
         <div class="stat"><b>2</b><span>Countries served</span></div>
       </div>
 
@@ -557,8 +571,8 @@
         <ul>
           <li>
             Contributed to Hadith Hotel Management System,
-            EGI Optik Inventory System, Job Talentio, <a href="https://qrja.id/id">QRJA</a>, and the 7Oz
-            Espresso platform.
+            EGI Optik Inventory System, and 7Oz Espresso. Currently developing
+            <a href="https://qrja.id/id">QRJA</a>, a multilingual job portal.
           </li>
           <li>
             Built the group's web estate: holding-company site, EGI Optik
@@ -704,37 +718,38 @@
       </div>
     </section>
 
-    <!-- 5. Job Talentio -->
+    <!-- 5. QRJA -->
     <section class="page">
-      <p class="kicker">04 · Featured project</p>
-      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/job-talentio/">Job Talentio</a></h2>
+      <p class="kicker">04 · Featured project · In development</p>
+      <h2><a href="https://farhan-nur-hakim.pages.dev/projects/qrja/">QRJA</a></h2>
       <p class="muted">
-        Job portal and applicant tracking system for the Uzbekistan market,
-        operating in Uzbek, Russian, and English.
+        A multilingual job portal and applicant tracking system for PT EGI Resources.
+        Research and development are nearing completion.
       </p>
-      <img class="shot" src="../public/images/projects/job-talentio/home.webp" alt="Job Talentio homepage" />
-      <p class="caption">Candidate homepage with category, city, and company discovery.</p>
-      <div class="shot-row">
-        <img src="../public/images/projects/job-talentio/job-discovery.webp" alt="Job search" />
-        <img src="../public/images/projects/job-talentio/job-detail.webp" alt="Job detail" />
+      <img class="shot" src="../public/images/projects/qrja/home.webp" alt="QRJA candidate homepage" />
+      <p class="caption">Candidates can search by job title, skill, company, and location.</p>
+      <div class="preview-screens">
+        <img src="../public/images/projects/qrja/employers.webp" alt="Employer search and job posting" />
+        <img src="../public/images/projects/qrja/home-mobile.webp" alt="Mobile candidate search" />
+        <img src="../public/images/projects/qrja/jobs.webp" alt="Mobile job filters" />
       </div>
-      <p class="caption">Job search with filters (left) and a vacancy detail page (right).</p>
+      <p class="caption">Employer homepage, mobile search, and job filters from the <a href="https://qrja.id/id">QRJA preview</a> in December 2026.</p>
 
       <p class="small">
-        <strong>Coverage.</strong> CV import with OCR, weighted candidate matching,
-        hiring pipeline, saved jobs, in-app chat, job alerts, Telegram sign-in, and
-        a super-admin console.
+        <strong>Launch plans.</strong> The original Uzbekistan launch under the
+        Job Talentio name did not go ahead. The team continued work as QRJA.
+        Indonesia is the first planned market. Launch dates for Uzbekistan
+        and Kazakhstan remain open.
       </p>
       <p class="small">
-        <strong>Build.</strong> A pnpm monorepo with a NestJS API, separate Next.js
-        apps for the portal and the admin console, Prisma over PostgreSQL,
-        Meilisearch for search, and Redis queues for alerts and indexing.
+        <strong>My work.</strong> I built CV import, candidate matching, and
+        recruiter tools in the earlier version. For QRJA, I improved mobile
+        search and keyboard navigation and automated release checks.
       </p>
       <p class="small">
-        <strong class="accent">Public demo.</strong> The
-        <a href="https://staging.jobtalent.io/en">Job Talentio staging site</a>
-        and <a href="https://github.com/EGI-HOLDING/job-talentio">source repository</a>
-        are public. The screenshots show the staging build as captured in November 2026.
+        <strong>Architecture.</strong> The Next.js portal and admin console share a
+        NestJS API. PostgreSQL stores applications, Meilisearch indexes jobs,
+        and Redis and BullMQ handle background tasks.
       </p>
 
       <div class="footer">
@@ -864,7 +879,7 @@
     <!-- Project index -->
     <section class="page">
       <p class="kicker">08 · Project index</p>
-      <h2>Nineteen documented projects.</h2>
+      <h2>Eighteen documented projects.</h2>
       <p class="muted">
         Each project opens its case study on the <a href="https://farhan-nur-hakim.pages.dev/projects/">portfolio website</a>.
       </p>
@@ -872,9 +887,8 @@
       <div style="margin-top: 8pt">
         <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/hadith-hotel-hms/">Hadith Hotel Management System</a><span>Next.js · PostgreSQL</span></div>
         <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/mecca-hotel-infrastructure/">Mecca Hotel</a><span>IT support · Networking</span></div>
-        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/job-talentio/">Job Talentio</a><span>Next.js · NestJS</span></div>
         <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/egi-optik-ims/">EGI Optik Inventory System</a><span>Next.js · PostgreSQL</span></div>
-        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/qrja/">QRJA</a><span>Next.js · NestJS</span></div>
+        <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/qrja/">QRJA</a><span>In development · Next.js · NestJS</span></div>
         <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/7oz-espresso/">7Oz Espresso</a><span>Go · Next.js</span></div>
         <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/egi-resources/">EGI Resources Holding</a><span>React · FastAPI</span></div>
         <div class="index-row"><a href="https://farhan-nur-hakim.pages.dev/projects/egi-optics/">EGI Optik Indonesia</a><span>WordPress · PHP</span></div>

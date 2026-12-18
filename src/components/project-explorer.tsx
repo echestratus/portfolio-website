@@ -31,6 +31,7 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
         project.title,
         project.tagline,
         project.shortDescription,
+        project.overview,
         project.category.join(" "),
         project.technologies.join(" "),
         project.features.join(" "),
