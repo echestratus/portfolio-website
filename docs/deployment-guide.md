@@ -6,7 +6,7 @@ This project is configured for **static export**. Cloudflare Pages serves the ge
 
 - **Static assets only.** The free plan serves static requests and bandwidth without a request cap.
 - **No Functions.** The site never calls a Pages Function, so the daily Worker request quota is untouched.
-- **Files:** 211 files (limit is 20,000 per deployment).
+- **Files:** 305 files (limit is 20,000 per deployment).
 - **Largest file:** the full QRJA demo at 23.61 MiB (limit is 25 MiB per file).
 - **No server-side runtime**, so there is nothing to cold-start or bill.
 
@@ -153,7 +153,7 @@ HTTPS is provisioned automatically and is included in the free plan.
 - [ ] `https://<domain>/` returns 200 and the dark/light toggle persists after reload.
 - [ ] `/projects/` search, category chips, and the technology filter work.
 - [ ] All `/projects/<slug>/` pages load and have a single `h1`.
-- [ ] At the QRJA video section, initial load only fetches posters. Play each clip, check subtitle switching and seeking, then close the player.
+- [ ] At the QRJA video section, initial load only fetches posters. Play each clip, switch subtitles, seek to the last 25 seconds and confirm segment requests skip to the selected point. Close the player and test the MP4 fallback.
 - [ ] The resume PDF downloads from the header, hero, and contact section.
 - [ ] The portfolio PDF downloads from the header, hero, and contact section.
 - [ ] Both PDFs open with a selectable text layer (resume must remain ATS-parseable).

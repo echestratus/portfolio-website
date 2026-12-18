@@ -22,6 +22,7 @@ export interface ProjectVideo {
   size: string;
   src: string;
   poster: string;
+  playlist?: string;
   subtitles: { src: string; language: string; label: string }[];
 }
 

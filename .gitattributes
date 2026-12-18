@@ -7,6 +7,7 @@
 
 # Binary assets
 *.mp4 binary
+*.m4s binary
 *.pdf binary
 *.png binary
 *.webp binary

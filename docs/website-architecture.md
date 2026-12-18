@@ -71,7 +71,7 @@ src/
     utils.ts
 public/
   images/projects/...     WebP project screenshots
-  videos/qrja/...         MP4 walkthroughs, WebP posters and WebVTT subtitles
+  videos/qrja/...         HLS segments, MP4 fallback, WebP posters and WebVTT subtitles
   farhan-nur-hakim-resume.pdf
   farhan-nur-hakim-portfolio.pdf
   favicon.svg
@@ -109,9 +109,15 @@ Key rules enforced by the model:
 - No web font downloads.
 - No third-party scripts, analytics, or embeds.
 - Project images are WebP at ≤1800 px and are lazy-loaded by `next/image` by default (priority only on the hero card and detail cover).
-- Measured export on 18 December 2026: **211 files, 55.8 MB total**. The two MP4s account for 40.7 MB on disk.
-- Project videos use native playback and two WebP posters (93 kB combined). The dialog mounts one video after a visitor chooses it. Closing the dialog unmounts the video. Direct MP4 links also work without JavaScript. MP4s use 720p H.264 at 24 fps, mono AAC and a front-loaded index for progressive playback. The PDFs link to the video section.
-- Static HTML means no server round trip beyond the CDN edge.
+- The December 2026 export is about 97 MB on disk, including 40.5 MB of HLS segments and 40.7 MB of standalone MP4 fallbacks. Visitors only load the two WebP posters (93 kB combined) before choosing a video.
+- Opening a video uses native HLS where available. Other browsers load the light hls.js player on demand with a short buffer. Closing the dialog releases the player. The full MP4 is a fallback for unsupported browsers, playback errors, and direct links without JavaScript.
+- The two 720p H.264 videos use 24 fps and mono AAC. The standalone files have a front-loaded index. HLS uses the same encoded streams in short fragments so seeking works even when a host ignores HTTP byte ranges. Both PDFs link to the video section.
+
+To refresh the stream after replacing an MP4, create a fresh directory for the new playlist, then run this example from the repository root. Update the playlist path, duration, file size, WebP poster, and both subtitle tracks together.
+
+```sh
+ffmpeg -i public/videos/qrja/introduction.mp4 -map 0:v:0 -map 0:a:0 -c copy -f hls -hls_segment_type fmp4 -hls_time 6 -hls_flags independent_segments -hls_playlist_type vod -hls_segment_filename "public/videos/qrja/introduction/%03d.m4s" public/videos/qrja/introduction/stream.m3u8
+```
 
 ## SEO
 

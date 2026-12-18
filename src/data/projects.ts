@@ -115,6 +115,7 @@ export const projects: Project[] = [
           duration: "2:49",
           size: "15.9 MB",
           src: "/videos/qrja/introduction.mp4",
+          playlist: "/videos/qrja/introduction/stream.m3u8",
           poster: "/videos/qrja/introduction.webp",
           subtitles: [
             { src: "/videos/qrja/introduction.en.vtt", language: "en", label: "English" },
@@ -127,6 +128,7 @@ export const projects: Project[] = [
           duration: "5:57",
           size: "24.8 MB",
           src: "/videos/qrja/fulldemo.mp4",
+          playlist: "/videos/qrja/fulldemo/stream.m3u8",
           poster: "/videos/qrja/fulldemo.webp",
           subtitles: [
             { src: "/videos/qrja/fulldemo.en.vtt", language: "en", label: "English" },
