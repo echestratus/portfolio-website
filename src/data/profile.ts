@@ -63,7 +63,7 @@ export const employment = [
       "Built and maintained the group's web estate: the corporate holding site, a defence-optics subsidiary site, three hospitality brand sites, a cafe platform, and internal operational systems for a hotel and an optics inventory division.",
     highlights: [
       "Delivered 15+ corporate websites across EGI Resources and its subsidiaries.",
-      "Shipped production systems: Hadith Hotel HMS, EGI Optik inventory, Job Talentio, Cari Kerja, and the 7Oz Espresso platform.",
+      "Shipped production systems: Hadith Hotel HMS, EGI Optik inventory, Job Talentio, QRJA, and the 7Oz Espresso platform.",
     ],
     technologies: ["Next.js", "React", "NestJS", "Go", "PostgreSQL", "Docker", "Nginx"],
     href: "/projects/",
@@ -280,12 +280,12 @@ export const projectWork = [
   },
   {
     period: "2026",
-    title: "Cari Kerja",
+    title: "QRJA",
     organization: "PT EGI Resources — IT project",
     description:
       "Live Indonesian job portal with job search, CV tools, and applicant tracking. Contributed to release automation, responsive layouts, and accessibility.",
     technologies: ["Next.js", "NestJS", "PostgreSQL", "Meilisearch"],
-    href: "/projects/cari-kerja/",
+    href: "/projects/qrja/",
   },
   {
     period: "2026",

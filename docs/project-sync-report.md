@@ -42,9 +42,11 @@ No source file inside the original project directories was modified, created, or
 - `C:\Users\Hakim\Documents\DriteAttire` — asset and reference folder for the Drite Attire project (no source repository). Used only to confirm the project's existence.
 - `C:\Users\Hakim\Documents\Freelance\job-portal` — contains five nested repositories. The initial audit used staging screenshots from the older implementation.
 
-## Cari Kerja follow-up
+## QRJA follow-up
 
 On 25 November 2026, the current Cari Kerja monorepo was inspected read-only. The private remote's production branch matched the production ref available locally. The public site was verified independently and provided the replacement screenshots.
+
+On 18 December 2026, the application metadata and release history confirmed the new name QRJA and production domain qrja.id. The screenshots were refreshed from the public site. Cloudflare Pages redirects the old case study URL to `/projects/qrja/` for previously shared links and PDFs.
 
 ## Safety notes
 

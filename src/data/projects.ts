@@ -390,9 +390,9 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "cari-kerja",
-    slug: "cari-kerja",
-    title: "Cari Kerja",
+    id: "qrja",
+    slug: "qrja",
+    title: "QRJA",
     tagline: "Indonesian job portal and applicant tracking system",
     shortDescription:
       "Live recruitment platform with job search and CV tools for candidates, plus job publishing and applicant tracking for employers.",
@@ -446,7 +446,7 @@ export const projects: Project[] = [
       ],
     },
     contributions: [
-      "Separated Cari Kerja's hosting and automated release verification across staging and production.",
+      "Separated the hosting environments for QRJA and automated release verification across staging and production.",
       "Improved mobile navigation, job search filters, and candidate and recruiter workspaces.",
       "Improved keyboard accessibility and aligned accessible names with visible labels for navigation and job actions.",
       "Localized PWA entry points and improved landscape layouts.",
@@ -459,36 +459,36 @@ export const projects: Project[] = [
       level: 1,
       screenshots: [
         {
-          src: "/images/projects/cari-kerja/home.webp",
-          alt: "Cari Kerja candidate homepage with keyword and location search",
+          src: "/images/projects/qrja/home.webp",
+          alt: "QRJA candidate homepage with keyword and location search",
           caption: "Candidate homepage",
         },
         {
-          src: "/images/projects/cari-kerja/jobs.webp",
-          alt: "Cari Kerja mobile job search panel with work mode and experience filters",
+          src: "/images/projects/qrja/jobs.webp",
+          alt: "QRJA mobile job search panel with work mode and experience filters",
           caption: "Mobile job search and filters",
         },
         {
-          src: "/images/projects/cari-kerja/employers.webp",
-          alt: "Cari Kerja employer page with a button to publish a vacancy",
+          src: "/images/projects/qrja/employers.webp",
+          alt: "QRJA employer page with candidate search and a button to publish a vacancy",
           caption: "Employer landing page",
         },
         {
-          src: "/images/projects/cari-kerja/home-mobile.webp",
-          alt: "Cari Kerja keyword and location search stacked on a mobile screen",
+          src: "/images/projects/qrja/home-mobile.webp",
+          alt: "QRJA keyword and location search stacked on a mobile screen",
           caption: "Mobile candidate homepage",
         },
       ],
       note: "Screenshots are from the public production site. The private source repository supports the technical details and contribution history.",
     },
     links: {
-      liveDemo: "https://cari-kerja.co.id/id",
+      liveDemo: "https://qrja.id/id",
     },
     confidentiality: "public",
     featured: true,
     cover: {
-      src: "/images/projects/cari-kerja/home.webp",
-      alt: "Cari Kerja candidate homepage with keyword and location search",
+      src: "/images/projects/qrja/home.webp",
+      alt: "QRJA candidate homepage with keyword and location search",
     },
   },
   {
