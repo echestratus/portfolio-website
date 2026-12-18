@@ -1,0 +1,14 @@
+{
+  "resume": {
+    "pages": 2,
+    "bytes": 108837
+  },
+  "portfolio": {
+    "pages": 10,
+    "bytes": 6471728
+  },
+  "combined": {
+    "pages": 12,
+    "bytes": 6486450
+  }
+}

@@ -6,7 +6,7 @@ This project is configured for **static export**. Cloudflare Pages serves the ge
 
 - **Static assets only.** The free plan serves static requests and bandwidth without a request cap.
 - **No Functions.** The site never calls a Pages Function, so the daily Worker request quota is untouched.
-- **Files:** 305 files (limit is 20,000 per deployment).
+- **Files:** 306 files (limit is 20,000 per deployment).
 - **Largest file:** the full QRJA demo at 23.61 MiB (limit is 25 MiB per file).
 - **No server-side runtime**, so there is nothing to cold-start or bill.
 
@@ -36,6 +36,7 @@ out/
   _headers
   farhan-nur-hakim-resume.pdf
   farhan-nur-hakim-portfolio.pdf
+  farhan-nur-hakim-resume-and-portfolio.pdf
   robots.txt
   sitemap.xml
 ```
@@ -154,9 +155,9 @@ HTTPS is provisioned automatically and is included in the free plan.
 - [ ] `/projects/` search, category chips, and the technology filter work.
 - [ ] All `/projects/<slug>/` pages load and have a single `h1`.
 - [ ] At the QRJA video section, initial load only fetches posters. Play each clip, switch subtitles, seek to the last 25 seconds and confirm segment requests skip to the selected point. Close the player and test the MP4 fallback.
-- [ ] The resume PDF downloads from the header, hero, and contact section.
-- [ ] The portfolio PDF downloads from the header, hero, and contact section.
-- [ ] Both PDFs open with a selectable text layer (resume must remain ATS-parseable).
+- [ ] The header and hero offer the combined PDF, resume and portfolio. Check each download and verify that opening the dialog alone requests no PDF.
+- [ ] Contact and footer links download the same three files directly.
+- [ ] All three PDFs have selectable text. Check that both bookmarks in the combined PDF lead to the correct first pages.
 - [ ] `/robots.txt` and `/sitemap.xml` return 200 and list the final domain.
 - [ ] `og.png` resolves and social previews render.
 - [ ] No mixed-content or console errors on mobile.
@@ -185,7 +186,8 @@ The export was tested with `wrangler pages dev out` (Wrangler 4.158.0) before de
 | `GET /sitemap.xml`, `/robots.txt` | 200 |
 | `GET /farhan-nur-hakim-resume.pdf` | 200, `application/pdf`, inline disposition |
 | `GET /farhan-nur-hakim-portfolio.pdf` | 200, `application/pdf`, inline disposition |
-| `_headers` | 7 valid rules parsed and applied |
+| `GET /farhan-nur-hakim-resume-and-portfolio.pdf` | 200, `application/pdf`, inline disposition |
+| `_headers` | 8 valid rules parsed and applied |
 | `/_next/static/*` | `Cache-Control: public, max-age=31536000, immutable` |
 | Functions | "No Functions. Shimming…" — none are deployed |
 

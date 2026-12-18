@@ -25,5 +25,9 @@
   Cache-Control: public, max-age=86400
   Content-Disposition: inline; filename="Farhan-Nur-Hakim-Portfolio.pdf"
 
+/farhan-nur-hakim-resume-and-portfolio.pdf
+  Cache-Control: public, max-age=86400
+  Content-Disposition: inline; filename="Farhan-Nur-Hakim-Resume-and-Portfolio.pdf"
+
 /og.png
   Cache-Control: public, max-age=604800

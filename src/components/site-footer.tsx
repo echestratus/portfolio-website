@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowUpRight, Mail } from "lucide-react";
-import { siteConfig, navigation } from "@/data/site";
+import { ArrowUpRight, Download, Mail } from "lucide-react";
+import { siteConfig, navigation, pdfDownloads } from "@/data/site";
 
 function GithubIcon({ className }: { className?: string }) {
   return (
@@ -43,7 +43,7 @@ export function SiteFooter() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-10 text-sm sm:gap-16">
+          <div className="grid grid-cols-[1fr_auto] gap-5 text-sm sm:gap-12">
             <div>
               <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">Navigate</p>
               <ul className="mt-4 space-y-2.5">
@@ -63,26 +63,18 @@ export function SiteFooter() {
             <div>
               <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">Resources</p>
               <ul className="mt-4 space-y-2.5">
-                <li>
-                  <a
-                    href={siteConfig.resumeFile}
-                    download={siteConfig.resumeFileName}
-                    className="inline-flex min-h-11 items-center gap-1 text-muted transition-colors hover:text-fg sm:min-h-0"
-                  >
-                    Resume (PDF)
-                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={siteConfig.portfolioFile}
-                    download={siteConfig.portfolioFileName}
-                    className="inline-flex min-h-11 items-center gap-1 text-muted transition-colors hover:text-fg sm:min-h-0"
-                  >
-                    Portfolio (PDF)
-                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </a>
-                </li>
+                {pdfDownloads.map((file) => (
+                  <li key={file.id}>
+                    <a
+                      href={file.href}
+                      download={file.filename}
+                      className="inline-flex min-h-11 items-center gap-1.5 text-muted transition-colors hover:text-fg sm:min-h-0"
+                    >
+                      <Download className="size-3.5 shrink-0" aria-hidden="true" />
+                      {file.title}
+                    </a>
+                  </li>
+                ))}
                 <li>
                   <a
                     href={`mailto:${siteConfig.email}`}

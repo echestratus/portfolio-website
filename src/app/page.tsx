@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { Hero } from "@/components/hero";
 import { Reveal } from "@/components/reveal";
-import { DownloadButtons } from "@/components/download-buttons";
+import { DownloadOptions } from "@/components/download-buttons";
 import { SectionHeading, Eyebrow } from "@/components/section-heading";
 import { ProjectCard } from "@/components/project-card";
 import { featuredProjects, infrastructureProjects, projects } from "@/data/projects";
@@ -397,55 +397,58 @@ export default function HomePage() {
       <section id="contact" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
           <Reveal>
-            <div className="relative overflow-hidden rounded-2xl border border-line bg-surface p-8 sm:p-12">
+            <div className="relative overflow-hidden rounded-2xl border border-line bg-surface p-5 sm:p-10">
               <div
                 aria-hidden="true"
                 className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-accent/10 blur-3xl"
               />
-              <div className="relative max-w-2xl">
-                <Eyebrow>Contact</Eyebrow>
-                <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-balance sm:text-4xl">
-                  Let&apos;s build something that has to work.
-                </h2>
-                <p className="mt-4 text-[15px] leading-relaxed text-muted">
-                  I am open to fullstack and backend roles, and to selected freelance work. The
-                  fastest way to reach me is email. Two documents are available below: a two-page
-                  ATS-friendly resume, and a portfolio deck with the case studies and screenshots.
-                </p>
+              <div className="relative grid items-center gap-9 lg:grid-cols-[1.2fr_1fr] lg:gap-14">
+                <div>
+                  <Eyebrow>Contact</Eyebrow>
+                  <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-balance sm:text-4xl">
+                    Let&apos;s build something that has to work.
+                  </h2>
+                  <p className="mt-4 text-[15px] leading-relaxed text-muted">
+                    I am open to fullstack and backend roles, and to selected freelance work. The
+                    fastest way to reach me is email.
+                  </p>
 
-                <div className="mt-8 flex flex-wrap gap-3">
-                  <a
-                    href={`mailto:${siteConfig.email}?subject=Portfolio%20inquiry`}
-                    className="group inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover"
-                  >
-                    <Mail className="h-4 w-4" aria-hidden="true" />
-                    {siteConfig.email}
-                  </a>
+                  <div className="mt-8 flex flex-wrap gap-3">
+                    <a
+                      href={`mailto:${siteConfig.email}?subject=Portfolio%20inquiry`}
+                      className="group inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover"
+                    >
+                      <Mail className="h-4 w-4" aria-hidden="true" />
+                      {siteConfig.email}
+                    </a>
+                  </div>
+
+                  <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted">
+                    <span className="font-mono">{siteConfig.location}</span>
+                    <span className="h-3 w-px bg-line-strong" aria-hidden="true" />
+                    <a
+                      href={siteConfig.github}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="inline-flex min-h-11 items-center gap-1 transition-colors hover:text-fg"
+                    >
+                      github.com/echestratus
+                      <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                    </a>
+                    <a
+                      href={siteConfig.linkedin}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="inline-flex min-h-11 items-center gap-1 transition-colors hover:text-fg"
+                    >
+                      linkedin
+                      <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                    </a>
+                  </div>
                 </div>
-
-                <DownloadButtons className="mt-4" />
-
-                <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted">
-                  <span className="font-mono">{siteConfig.location}</span>
-                  <span className="h-3 w-px bg-line-strong" aria-hidden="true" />
-                  <a
-                    href={siteConfig.github}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="inline-flex min-h-11 items-center gap-1 transition-colors hover:text-fg"
-                  >
-                    github.com/echestratus
-                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                  </a>
-                  <a
-                    href={siteConfig.linkedin}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="inline-flex min-h-11 items-center gap-1 transition-colors hover:text-fg"
-                  >
-                    linkedin
-                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                  </a>
+                <div id="downloads" className="scroll-mt-24">
+                  <h3 className="mb-4 text-lg font-semibold tracking-tight">Download PDFs</h3>
+                  <DownloadOptions />
                 </div>
               </div>
             </div>

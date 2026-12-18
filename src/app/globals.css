@@ -64,6 +64,15 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+html:has(#pdf-dialog[open]) {
+  overflow: hidden;
+}
+
+/* Keep the sticky header legible when following the static download link. */
+html:not([data-js]) body > header {
+  background-color: var(--bg);
+}
+
 body {
   background-color: var(--bg);
   color: var(--fg);

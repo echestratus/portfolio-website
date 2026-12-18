@@ -1,3 +1,5 @@
+import pdfInfo from "./pdf-info.json";
+
 /**
  * Public site configuration.
  *
@@ -28,11 +30,23 @@ export const siteConfig = {
     width: 800,
     height: 1067,
   },
-  resumeFile: "/farhan-nur-hakim-resume.pdf",
-  resumeFileName: "Farhan-Nur-Hakim-Resume.pdf",
-  portfolioFile: "/farhan-nur-hakim-portfolio.pdf",
-  portfolioFileName: "Farhan-Nur-Hakim-Portfolio.pdf",
 } as const;
+
+const documents = [
+  { id: "combined", title: "Resume + portfolio", description: "One PDF", suffix: "Resume-and-Portfolio" },
+  { id: "resume", title: "Resume", description: "ATS-friendly", suffix: "Resume" },
+  { id: "portfolio", title: "Portfolio", description: "Case studies", suffix: "Portfolio" },
+] as const;
+
+export const pdfDownloads = documents.map(({ id, title, description, suffix }) => {
+  const { pages, bytes } = pdfInfo[id];
+  const filename = `Farhan-Nur-Hakim-${suffix}.pdf`;
+  return {
+    id, title, description, pages, filename,
+    href: `/${filename.toLowerCase()}`,
+    size: bytes >= 1_000_000 ? `${(bytes / 1_000_000).toFixed(1)} MB` : `${Math.ceil(bytes / 1000)} KB`,
+  };
+});
 
 export const navigation = [
   { label: "Work", href: "/#work" },

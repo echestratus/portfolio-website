@@ -24,7 +24,7 @@ Cloudflare Pages can run Next.js SSR through the OpenNext adapter, but that requ
 - Every route is pre-rendered at build time.
 - Images are pre-sized WebP files served directly (`images.unoptimized = true` because the Next.js optimizer needs a server).
 - There are no API routes, middleware, cookies, or dynamic search parameters that require a server.
-- The whole deployment is a folder of HTML, CSS, JS, images, videos, WebVTT tracks and two PDFs.
+- The whole deployment is a folder of HTML, CSS, JS, images, videos, WebVTT tracks and three PDFs.
 
 ## Routes
 
@@ -74,12 +74,13 @@ public/
   videos/qrja/...         HLS segments, MP4 fallback, WebP posters and WebVTT subtitles
   farhan-nur-hakim-resume.pdf
   farhan-nur-hakim-portfolio.pdf
+  farhan-nur-hakim-resume-and-portfolio.pdf
   favicon.svg
   apple-touch-icon.png
   og.png
   _headers                Cloudflare Pages response headers
 documents/                HTML sources for the resume and portfolio PDFs
-scripts/                  build-documents, install-hooks, strip-ai-trailer
+scripts/                  build-documents, combine-documents, install-hooks, strip-ai-trailer
 docs/                     Audit, evidence, architecture, verification, deployment
 ```
 
@@ -150,6 +151,7 @@ hidden skip link, which expands on focus. No page has horizontal overflow at
 
 - Add a project: append an object to `projects` in `src/data/projects.ts`, add WebP images under `public/images/projects/<slug>/`, rebuild. The sitemap, catalog, filters, and detail page are generated automatically.
 - Change copy: edit the data file, not the components.
-- Update the documents: edit `documents/resume.html` or `documents/portfolio.html`, then run `npm run build:documents`. Do not hand-edit the PDFs; they are generated.
+- Edit `documents/resume.html` or `documents/portfolio.html`, then run `npm run build:documents`. After Chrome exports the individual PDFs, `scripts/combine-documents.mjs` uses `pdf-lib` locally to assemble the bookmarked PDF and write `src/data/pdf-info.json`. Commit the three public PDFs and the JSON together.
+- The header and hero open a shared native dialog with the three options. Its links fall back to the homepage downloads section without JavaScript. Contact and footer links download the selected static file directly.
 - Change contact details: edit `src/data/site.ts` and mirror the same values in `documents/resume.html` and `documents/portfolio.html`, then rebuild the documents.
 - Change the domain: set `NEXT_PUBLIC_SITE_URL` in the Cloudflare Pages build environment and rebuild.

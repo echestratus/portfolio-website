@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { navigation, siteConfig } from "@/data/site";
+import { DownloadTrigger } from "@/components/download-buttons";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export function SiteHeader() {
@@ -51,7 +52,7 @@ export function SiteHeader() {
           <span className="flex h-8 w-8 items-center justify-center rounded-md border border-line-strong bg-surface font-mono text-[11px] font-semibold tracking-tight text-accent transition-colors group-hover:border-accent/50">
             FH
           </span>
-          <span className="hidden flex-col leading-tight sm:flex">
+          <span className="hidden flex-col leading-tight sm:flex md:max-lg:hidden">
             <span className="text-[13px] font-medium tracking-tight">{siteConfig.name}</span>
             <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
               Software Engineer
@@ -81,20 +82,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a
-            href={siteConfig.resumeFile}
-            download={siteConfig.resumeFileName}
-            className="hidden h-9 items-center gap-1.5 rounded-full bg-accent px-3.5 text-[12px] font-medium text-accent-contrast transition-colors hover:bg-accent-hover sm:inline-flex"
-          >
-            Resume
-          </a>
-          <a
-            href={siteConfig.portfolioFile}
-            download={siteConfig.portfolioFileName}
-            className="hidden h-9 items-center rounded-full border border-line bg-surface px-3.5 text-[12px] font-medium text-fg transition-colors hover:border-line-strong lg:inline-flex"
-          >
-            Portfolio
-          </a>
+          <DownloadTrigger compact onOpen={() => setOpen(false)} />
           <ThemeToggle />
           <button
             type="button"
@@ -123,22 +111,6 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <a
-              href={siteConfig.resumeFile}
-              download={siteConfig.resumeFileName}
-              onClick={() => setOpen(false)}
-              className="flex min-h-11 items-center border-t border-line/60 py-3 text-sm font-medium text-accent"
-            >
-              Download resume (PDF)
-            </a>
-            <a
-              href={siteConfig.portfolioFile}
-              download={siteConfig.portfolioFileName}
-              onClick={() => setOpen(false)}
-              className="flex min-h-11 items-center border-t border-line/60 py-3 text-sm text-muted"
-            >
-              Download portfolio (PDF)
-            </a>
           </nav>
         </div>
       )}

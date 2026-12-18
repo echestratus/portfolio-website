@@ -160,7 +160,8 @@ The author confirmed that the software role at EGI Resources is ongoing, so the 
 
 - `documents/resume.html` → `public/farhan-nur-hakim-resume.pdf`: single column, no tables, no text boxes, no images, standard sans-serif, selectable text. Verified by extracting the PDF text layer.
 - `documents/portfolio.html` → `public/farhan-nur-hakim-portfolio.pdf`: ten A4 pages with images and selectable text, including the Mecca Hotel field case study.
-- Both files are rebuilt by `npm run build:documents`. The resume includes selected projects, and the portfolio index covers all 18 published case studies. Both use the website's employer mapping and contact details.
+- `public/farhan-nur-hakim-resume-and-portfolio.pdf` combines the two exports. Bookmarks point to the resume on page 1 and the portfolio on page 3. All 12 rendered pages, extracted text and 51 link targets and positions match the source PDFs.
+- `npm run build:documents` rebuilds all three downloads and refreshes their page counts and byte sizes. The resume includes selected projects, and the portfolio index covers all 18 published case studies. Both use the website's employer mapping and contact details.
 - The digital infrastructure summary is described without addresses, hostnames, or credentials in all three places.
 
 ### PDF audit on 18 December 2026

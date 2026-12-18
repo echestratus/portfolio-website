@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /**
- * Builds the two public PDFs from the HTML sources in `documents/`.
+ * Builds the two source PDFs, then combines them and updates download metadata.
  *
  *   documents/resume.html    -> public/farhan-nur-hakim-resume.pdf
  *   documents/portfolio.html -> public/farhan-nur-hakim-portfolio.pdf
+ *   both PDFs                -> public/farhan-nur-hakim-resume-and-portfolio.pdf
  *
  * Requires a Chromium-based browser (Chrome, Edge, Chromium, or Brave).
  * The generated PDFs keep real, selectable text, which is what makes the resume
@@ -82,3 +83,5 @@ for (const job of jobs) {
     `[documents] ${job.source} -> ${job.target} (${Math.round(size / 1024)} KB)`,
   );
 }
+
+await import("./combine-documents.mjs");

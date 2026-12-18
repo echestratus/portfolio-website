@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Download, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
+import { DownloadTrigger } from "@/components/download-buttons";
 import { siteConfig } from "@/data/site";
 
 export function Hero() {
@@ -41,11 +42,11 @@ export function Hero() {
               networks, computers, CCTV, and room access.
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-2 sm:mt-8 sm:gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-2 max-[360px]:grid sm:mt-8 sm:gap-3">
               <Link
                 href="/projects/"
                 prefetch={false}
-                className="group inline-flex h-11 items-center gap-2 rounded-full bg-accent px-3.5 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover sm:px-5"
+                className="group inline-flex h-11 items-center justify-center gap-2 rounded-full bg-accent px-3.5 text-sm font-medium text-accent-contrast transition-colors hover:bg-accent-hover sm:px-5"
               >
                 Explore projects
                 <ArrowRight
@@ -53,21 +54,7 @@ export function Hero() {
                   className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
                 />
               </Link>
-              <a
-                href={siteConfig.resumeFile}
-                download={siteConfig.resumeFileName}
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-line-strong bg-surface px-3.5 text-sm font-medium transition-colors hover:border-accent/50 sm:px-5"
-              >
-                <Download className="h-4 w-4" aria-hidden="true" />
-                Download resume
-              </a>
-              <a
-                href={siteConfig.portfolioFile}
-                download={siteConfig.portfolioFileName}
-                className="inline-flex h-11 items-center gap-1.5 rounded-full px-2 text-sm font-medium text-muted underline decoration-line-strong decoration-1 underline-offset-4 transition-colors hover:text-fg hover:decoration-accent/60"
-              >
-                Portfolio PDF
-              </a>
+              <DownloadTrigger />
             </div>
           </div>
 

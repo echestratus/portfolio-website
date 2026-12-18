@@ -83,7 +83,7 @@ docs/               audit, evidence, architecture, verification, deployment
 
 ## Notes
 
-- Two documents are published: an ATS-friendly resume (`public/farhan-nur-hakim-resume.pdf`) and a portfolio deck (`public/farhan-nur-hakim-portfolio.pdf`). Both are generated from the HTML sources in `documents/` with `npm run build:documents`, so the site, the resume, and the deck stay in sync.
+- Visitors can download the ATS-friendly resume, the portfolio deck, or both in [one bookmarked PDF](public/farhan-nur-hakim-resume-and-portfolio.pdf). Run `npm run build:documents` after editing the HTML in `documents/`. Commit all three PDFs and the generated page counts and sizes in `src/data/pdf-info.json` together.
 - The original portfolio PDF supplied by the author is preserved at the workspace root and is not modified.
 - `hotel-kampoeng-indonesia` is included on the author's explicit confirmation that it was delivered for EGI Resources' Kampoeng Indonesia property business. Its Git history contains no attributable commits, and the project page says so.
 - Internal hotel and inventory systems are described without public deployment links. Addresses, hostnames, and credentials from the on-premise infrastructure engagement are not published.
